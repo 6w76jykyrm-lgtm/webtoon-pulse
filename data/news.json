@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T01:34:06.367232+00:00",
+  "updatedAt": "2026-11-29T01:31:42.676472+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
     {
@@ -171,20 +171,6 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-55701c176a649f2e",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "WEBTOON Entertainment Beats Q3 Earnings Estimates, Issues Revenue Guidance Above Forecasts - Yahoo Finance",
-      "publishedAt": "2026-11-10",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcWgxSGFmNEJ3ZE5JR1JOVFVrTExZWFNHeF9XSFN6ZHVuYU4tc2lncFpvR29HNUM0V0lqY3pLMUFWZ0VMMHlmZTY0WE1PcXNZOERScGtscjRnX2JhOWNpYmxfSTZhWDNTbGc5ZWpodHd1bHZZRV9ScF9KLXU5Ymd3eGJZN0VXOWRLTUFpMExvdWFkN0lNemQ1NWwzQ1lXcEdKZ3d5VjQwSQ?oc=5",
-      "source": "Yahoo Finance",
-      "verificationStatus": "unverified",
-      "titleKo": "WEBTOON Entertainment, 3분기 실적 예상치 상회, 예상보다 높은 매출 가이던스 발표 - Yahoo Finance",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
       "id": "rss-83a3321c8d1c6077",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -252,6 +238,20 @@
       "verificationStatus": "unverified",
       "titleKo": "웹툰 엔터테인먼트, 수익성 테스트 통과 - Investing.com",
       "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-ebb16b11dba56369",
+      "competitor": "webtoon",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "INKLORE'S FIRST 'ELECEED' WEBTOON COLLECTION LEADS ANIME - ICv2",
+      "publishedAt": "2026-10-30",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOakhwQ3BQNmN3NWZwS0VGMm50c0I2c090VjNDLVpicXl2LXhVdlh6N3ZGVjE1T210WVhBZXZQMWNxUXZId3lReWdWOFNsOWNSdVhLdDltVDBiU1NxVlg1X3NEcFk2YmdFNElGbHF6TldieHJWRnVTRWhXanY5MjBDcDJjazlSNFZpOUQ1QUNBVkFhYUw2dXV4UzFKYw?oc=5",
+      "source": "ICv2",
+      "verificationStatus": "unverified",
+      "titleKo": "INKLORE의 첫 번째 'ELECEED' 웹툰 컬렉션이 애니메이션 - ICv2를 선도합니다.",
+      "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     }
   ]
