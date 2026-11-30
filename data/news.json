@@ -1,18 +1,32 @@
 {
-  "updatedAt": "2026-11-29T01:31:42.676472+00:00",
+  "updatedAt": "2026-11-30T01:40:46.720630+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
     {
-      "id": "rss-22aae91494e03c57",
+      "id": "rss-a90e6c59f26978df",
       "competitor": "webtoon",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "WEBTOON Officially Gives Marvel Comics Readers the Chance to Save Their Favorite Titles Forever - Comic Book Resources",
+      "publishedAt": "2026-11-25",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSU1TQThFNFBxRzBnRWlyS0JLbUN2Smk1bkVFNnRYa3Z0WTZ2TUhUWnZxUm8xRXZ2UnBMN2R4VW5IY281V0pKQTdXYjBoSFFrZHR3c2M2WlZQU1oxLXRid3U4dmg0WEdJUG1ubnB6UnRMTnQwWXZrRW5leE5RN1liekZPQnNjZURXRG1Gag?oc=5",
+      "source": "Comic Book Resources",
+      "verificationStatus": "unverified",
+      "titleKo": "WEBTOON은 마블 코믹스 독자들에게 자신이 좋아하는 작품을 영원히 저장할 수 있는 기회를 공식적으로 제공합니다 - 만화책 자료",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-c8b3383d854aae24",
+      "competitor": "tapas",
       "type": "기타 업계 뉴스",
       "category": "기타 업계 뉴스",
-      "title": "Marvel partners with WebToon for exciting new app - IMDb",
-      "publishedAt": "2026-11-24",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LaW1nckRzTU05X0tQa2VibUFWOEZ3WC03cEJiMml4QlBMR3pxb0hvU2w5LWg5cHFiTmdva1Z0QlB6eXpXXzg3Xy02TWdvUWlEWVlqQ0xfeGljY2tjNzNQa2U5YlRqQUpkWk9B?oc=5",
-      "source": "IMDb",
+      "title": "Petition · Demand Kakao Provide Answers to Tapas Readers and Creators - United States - Change.org",
+      "publishedAt": "2026-11-21",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQnlaamtZdDl6YlRRd1NaUEZHRS1qS296SDZlQWtMVThRREs1RmJONXJ3dnN6NGI4d3dHRkZ6X0J6WFlOY0hOTHhtY1hnZGhzdGs1Z3pqMzBvNllDczVRQXJ6bHRRS3dJM01Gd2U0Z0FVUFhWTGprREdWWnd2RFlZMFB5ZU9LeTRhMWkw?oc=5",
+      "source": "Change.org",
       "verificationStatus": "unverified",
-      "titleKo": "Marvel은 흥미로운 새 앱을 위해 WebToon과 파트너십을 맺었습니다 - IMDb",
+      "titleKo": "청원 · 카카오가 타파스 독자와 창작자에게 답변을 제공하도록 요구 - 미국 - Change.org",
       "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
@@ -59,20 +73,6 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-1e677da1ffc15f19",
-      "competitor": "manta",
-      "type": "비즈니스·전략",
-      "category": "비즈니스·전략",
-      "title": "Ridi launches free Manta space for independent creators, plans monetization - Chosunbiz",
-      "publishedAt": "2026-11-17",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pV2NlNHMwVGVaclk2QWR3Um5aeUF0c2cwRXZDcHR2TnpaamVDWGlJSW12cGUydjV6Qkg4LUNTVnJQS0hXejFBV2pEWl9mOUFMZXYzS3BZc3ZsUTNwbjBuUE5OT1NuS0dYLUpYbHd5eWlLbTE1ZXdFb0F30gGOAUFVX3lxTE13b1haR3NxNjlsYUdub0VuejhGbERHU2tkS2ZWTjN1RVFwS0RGZWVTbXZ3a0FleExpMzJ2RFZzS2c2VnVwOE9QQnBrVjZrS2dUWERfQ3E1VERCMUtndl9fRlZ2WUkxTXdvLXlKUW9GQTJjYnJsM19PV0U4RlJ6anZrQTJOWGJFOE5KZVNMZmc?oc=5",
-      "source": "Chosunbiz",
-      "verificationStatus": "unverified",
-      "titleKo": "Ridi, 독립 크리에이터를 위한 무료 Manta 공간 론칭, 수익화 계획 - 조선비즈",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
       "id": "rss-04214b7162fc060d",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -98,20 +98,6 @@
       "verificationStatus": "unverified",
       "titleKo": "Marvel Unlimited 웹툰 리더 출시: 모든 태블릿이 아닌, 스크린캡 없음 - Bleeding Cool News",
       "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-d405042e6217320b",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Webtoon Board Reaches Shareholder Deal in IPO Derivative Lawsuit - Bloomberg Law News",
-      "publishedAt": "2026-11-16",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPampSaEhxWVhTazg2enowSW83bXRzQm9GQWZuVFBiLUxtR3k0S1lXZEZCVk5tcXM2WUdCaThSQTg2S1Y5VFJkUnZReUhsM0dkU3RoYUhydGIyMjBoZDQ4aVRQQkRrbTA3R3VMamZ3R2F5ZWJwRF9vd2FxWnpSRExzMVRvOUktb05Zdjg1Q2RiRDVhUWYyX1lDNXdRMmRIWXFtT2d0amRqbHRnRVl4R2c?oc=5",
-      "source": "Bloomberg Law News",
-      "verificationStatus": "unverified",
-      "titleKo": "웹툰보드, IPO 파생소송에서 주주계약 성사 - Bloomberg Law News",
-      "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
@@ -143,6 +129,20 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
+      "id": "rss-a72ff194116c6688",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "With Disney+ and Hulu’s Korean Romantic Epic ‘The Remarried Empress,’ Webtoon Entertainment Enters a New Phase in Hollywood - IMDb",
+      "publishedAt": "2026-11-14",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mRzdPSFc1SEFhNDZ2c2dMUU1JVHJ1MEhfa1Q2bGlHTDc1dWJ4Zm1DV0ZDS2YzMHRvRTN5S1ZOUEllVEEyUkdKR2x3NUVSQQ?oc=5",
+      "source": "IMDb",
+      "verificationStatus": "unverified",
+      "titleKo": "디즈니+와 훌루의 한국 로맨틱 대작 '재혼황후'로 웹툰 엔터테인먼트, 할리우드에서 새로운 국면 진입 - IMDb",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
       "id": "rss-3c18b7c913d3a4de",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -168,6 +168,34 @@
       "verificationStatus": "unverified",
       "titleKo": "영국 마블 웹툰 고객에게 과다 청구, 부가가치세 환급 처리 - Bleeding Cool News",
       "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-556c3a1f501560b6",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "WEBTOON: 3 Key Takeaways for Long-Term Investors - The Motley Fool",
+      "publishedAt": "2026-11-10",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOGMxUHh1QkVPcGwxRHBMcVFwbm9lV0VrakRLblZrTkwxazNHM01ET1piX21hNmxLeDI3eXJoYTZST1pSRTJOZ1M2MlltaWtNUU9WZUFUX1hkVTBjbTU5aTNwczdVVUNmb0U3ZUhoRkVaUjBtM2h4WmtZTkdhRGY2SFlSVS1wRWppSjVLR1JsSkhud09UWHJaVUNJalp1ZHFp?oc=5",
+      "source": "The Motley Fool",
+      "verificationStatus": "unverified",
+      "titleKo": "웹툰: 장기 투자자를 위한 3가지 핵심 사항 - The Motley Fool",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-07c1825f10749d18",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "WEBTOON (WBTN) Q3 2026 Earnings Call Transcript - The Motley Fool",
+      "publishedAt": "2026-11-10",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYlJiMGJaenZkZGk1blBuZ1BIN096VFRnTEU2eGZwalo4THVQbXBTLURKS3dhLXBHU0R0NnZyakZXMUFtRU14SHlyOUh0M2RpTlllak5VcHZtNDBlR1VWYUhXMXViaFE2Xy1QajFiSlY1d1FBZGJWeXhYNGJmU3BYaFJzcHhNQmZBOWdOQlNnZmRrUWJ1WHJfMmJsTWo0akhIMFhaQW5pbw?oc=5",
+      "source": "The Motley Fool",
+      "verificationStatus": "unverified",
+      "titleKo": "WEBTOON (WBTN) 2026년 3분기 실적 통화 대본 - The Motley Fool",
+      "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
@@ -213,20 +241,6 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-21b364e8927e001d",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "With Disney+ and Hulu’s Korean Romantic Epic ‘The Remarried Empress,’ Webtoon Entertainment Enters a New Phase in Hollywood - IMDb",
-      "publishedAt": "2026-11-05",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE10cUlFLS1sR0s4RUhaTFlnNEEteVUyUkxveHFmZkxXTHVoRlBKQWotaTlyT01mLXB4XzN2aXQtOVpwMDV3X1ZCRXJrQVVqWm5iZEdWNC11TGlGNFdaVlhzWUNLNDVGZw?oc=5",
-      "source": "IMDb",
-      "verificationStatus": "unverified",
-      "titleKo": "디즈니+와 훌루의 한국 로맨틱 대작 '재혼황후'로 웹툰 엔터테인먼트, 할리우드에서 새로운 국면 진입 - IMDb",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
       "id": "rss-40050940ecbc7f98",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -238,20 +252,6 @@
       "verificationStatus": "unverified",
       "titleKo": "웹툰 엔터테인먼트, 수익성 테스트 통과 - Investing.com",
       "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-ebb16b11dba56369",
-      "competitor": "webtoon",
-      "type": "콘텐츠·IP",
-      "category": "콘텐츠·IP",
-      "title": "INKLORE'S FIRST 'ELECEED' WEBTOON COLLECTION LEADS ANIME - ICv2",
-      "publishedAt": "2026-10-30",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOakhwQ3BQNmN3NWZwS0VGMm50c0I2c090VjNDLVpicXl2LXhVdlh6N3ZGVjE1T210WVhBZXZQMWNxUXZId3lReWdWOFNsOWNSdVhLdDltVDBiU1NxVlg1X3NEcFk2YmdFNElGbHF6TldieHJWRnVTRWhXanY5MjBDcDJjazlSNFZpOUQ1QUNBVkFhYUw2dXV4UzFKYw?oc=5",
-      "source": "ICv2",
-      "verificationStatus": "unverified",
-      "titleKo": "INKLORE의 첫 번째 'ELECEED' 웹툰 컬렉션이 애니메이션 - ICv2를 선도합니다.",
-      "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     }
   ]
