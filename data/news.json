@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-11-30T01:40:46.720630+00:00",
+  "updatedAt": "2026-12-01T02:11:30.603565+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
+    {
+      "id": "rss-e92b244c93fa87c9",
+      "competitor": "webtoon",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "25 Best Webtoon Series Everyone Needs To Read - ScreenRant",
+      "publishedAt": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05bDFJWFJISEpBUHhLQVlpS3JOYmFPX19sMUxNRFZYdjlpWlVkUDNWa0lvMzA5cWhJajFZRmVHQWtEcVRKQk1FNWJCeUJDSldnYi1OUEFR?oc=5",
+      "source": "ScreenRant",
+      "verificationStatus": "unverified",
+      "titleKo": "25 Best Webtoon Series Everyone Needs To Read - ScreenRant",
+      "translationStatus": "unavailable",
+      "summary": "한국어 번역을 가져오지 못했습니다. RSS 제목 기준 자동 분류이며 기사 본문과 관련성은 검증되지 않았습니다."
+    },
     {
       "id": "rss-a90e6c59f26978df",
       "competitor": "webtoon",
@@ -98,20 +112,6 @@
       "verificationStatus": "unverified",
       "titleKo": "Marvel Unlimited 웹툰 리더 출시: 모든 태블릿이 아닌, 스크린캡 없음 - Bleeding Cool News",
       "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-b05d77c7c2d5dca1",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Webtoon (WBTN) Reliance on International Sales: What Investors Need to Know - Yahoo Finance",
-      "publishedAt": "2026-11-16",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSkRNU1A1WV95ckNxOV9kY1djNjNzRjJvamdrWTdRQWk4WGRzaXdWNVl2Qk1HOU8xblVBbE9DWGU1ZDlPQkhMdTJRMDZOQW5mZ0lYUmEwZ2VaMHNXWGpVUmFBNmtRSmN5dHJKZWZXYi1SZ1RaV2F6RnRRVjdWVEItMzJvYjhON1NjS1piMko1Y2hqZXFFUzZSRUg1TTNpYjZVaExvblpUNUg4QQ?oc=5",
-      "source": "Yahoo Finance",
-      "verificationStatus": "unverified",
-      "titleKo": "웹툰(WBTN) 해외 판매 의존: 투자자가 알아야 할 사항 - Yahoo Finance",
-      "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
