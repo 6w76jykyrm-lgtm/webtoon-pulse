@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T02:11:30.603565+00:00",
+  "updatedAt": "2026-12-02T02:33:11.653062+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
     {
@@ -27,20 +27,6 @@
       "source": "Comic Book Resources",
       "verificationStatus": "unverified",
       "titleKo": "WEBTOON은 마블 코믹스 독자들에게 자신이 좋아하는 작품을 영원히 저장할 수 있는 기회를 공식적으로 제공합니다 - 만화책 자료",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-c8b3383d854aae24",
-      "competitor": "tapas",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Petition · Demand Kakao Provide Answers to Tapas Readers and Creators - United States - Change.org",
-      "publishedAt": "2026-11-21",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQnlaamtZdDl6YlRRd1NaUEZHRS1qS296SDZlQWtMVThRREs1RmJONXJ3dnN6NGI4d3dHRkZ6X0J6WFlOY0hOTHhtY1hnZGhzdGs1Z3pqMzBvNllDczVRQXJ6bHRRS3dJM01Gd2U0Z0FVUFhWTGprREdWWnd2RFlZMFB5ZU9LeTRhMWkw?oc=5",
-      "source": "Change.org",
-      "verificationStatus": "unverified",
-      "titleKo": "청원 · 카카오가 타파스 독자와 창작자에게 답변을 제공하도록 요구 - 미국 - Change.org",
       "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
@@ -87,6 +73,20 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
+      "id": "rss-0f81dc7e14092318",
+      "competitor": "webtoon",
+      "type": "비즈니스·전략",
+      "category": "비즈니스·전략",
+      "title": "Marvel Unlimited Webtoon Reader Launch: Not All Tablets, No Screencaps - Bleeding Cool News",
+      "publishedAt": "2026-11-16",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLW44aThNR28xSjhrUW5ZaV9id3VNWkZ1RnFTd3B0ZkYtXzRRQ0dhb3RJVTlBdTFqcUJFQ21FWmpxRlNqYzJUS0ZwbmZHTHoza3ItTWxZT3poQVExUkNlN3JHV2FsNi1heUhkTGxGRnlEdXRNLWNfb09jTkVwRGVzckEzOTd1aWlCZm1EY3o2cDVJVHlTMksyY25VcXN4cG9MYWZF?oc=5",
+      "source": "Bleeding Cool News",
+      "verificationStatus": "unverified",
+      "titleKo": "Marvel Unlimited 웹툰 리더 출시: 모든 태블릿이 아닌, 스크린캡 없음 - Bleeding Cool News",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
       "id": "rss-04214b7162fc060d",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -101,18 +101,18 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-0f81dc7e14092318",
+      "id": "rss-b05d77c7c2d5dca1",
       "competitor": "webtoon",
-      "type": "비즈니스·전략",
-      "category": "비즈니스·전략",
-      "title": "Marvel Unlimited Webtoon Reader Launch: Not All Tablets, No Screencaps - Bleeding Cool News",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "Webtoon (WBTN) Reliance on International Sales: What Investors Need to Know - Yahoo Finance",
       "publishedAt": "2026-11-16",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLW44aThNR28xSjhrUW5ZaV9id3VNWkZ1RnFTd3B0ZkYtXzRRQ0dhb3RJVTlBdTFqcUJFQ21FWmpxRlNqYzJUS0ZwbmZHTHoza3ItTWxZT3poQVExUkNlN3JHV2FsNi1heUhkTGxGRnlEdXRNLWNfb09jTkVwRGVzckEzOTd1aWlCZm1EY3o2cDVJVHlTMksyY25VcXN4cG9MYWZF?oc=5",
-      "source": "Bleeding Cool News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSkRNU1A1WV95ckNxOV9kY1djNjNzRjJvamdrWTdRQWk4WGRzaXdWNVl2Qk1HOU8xblVBbE9DWGU1ZDlPQkhMdTJRMDZOQW5mZ0lYUmEwZ2VaMHNXWGpVUmFBNmtRSmN5dHJKZWZXYi1SZ1RaV2F6RnRRVjdWVEItMzJvYjhON1NjS1piMko1Y2hqZXFFUzZSRUg1TTNpYjZVaExvblpUNUg4QQ?oc=5",
+      "source": "Yahoo Finance",
       "verificationStatus": "unverified",
-      "titleKo": "Marvel Unlimited 웹툰 리더 출시: 모든 태블릿이 아닌, 스크린캡 없음 - Bleeding Cool News",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+      "titleKo": "Webtoon (WBTN) Reliance on International Sales: What Investors Need to Know - Yahoo Finance",
+      "translationStatus": "unavailable",
+      "summary": "한국어 번역을 가져오지 못했습니다. RSS 제목 기준 자동 분류이며 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
       "id": "rss-2828e8e163fff724",
@@ -171,34 +171,6 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-556c3a1f501560b6",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "WEBTOON: 3 Key Takeaways for Long-Term Investors - The Motley Fool",
-      "publishedAt": "2026-11-10",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOOGMxUHh1QkVPcGwxRHBMcVFwbm9lV0VrakRLblZrTkwxazNHM01ET1piX21hNmxLeDI3eXJoYTZST1pSRTJOZ1M2MlltaWtNUU9WZUFUX1hkVTBjbTU5aTNwczdVVUNmb0U3ZUhoRkVaUjBtM2h4WmtZTkdhRGY2SFlSVS1wRWppSjVLR1JsSkhud09UWHJaVUNJalp1ZHFp?oc=5",
-      "source": "The Motley Fool",
-      "verificationStatus": "unverified",
-      "titleKo": "웹툰: 장기 투자자를 위한 3가지 핵심 사항 - The Motley Fool",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-07c1825f10749d18",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "WEBTOON (WBTN) Q3 2026 Earnings Call Transcript - The Motley Fool",
-      "publishedAt": "2026-11-10",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPYlJiMGJaenZkZGk1blBuZ1BIN096VFRnTEU2eGZwalo4THVQbXBTLURKS3dhLXBHU0R0NnZyakZXMUFtRU14SHlyOUh0M2RpTlllak5VcHZtNDBlR1VWYUhXMXViaFE2Xy1QajFiSlY1d1FBZGJWeXhYNGJmU3BYaFJzcHhNQmZBOWdOQlNnZmRrUWJ1WHJfMmJsTWo0akhIMFhaQW5pbw?oc=5",
-      "source": "The Motley Fool",
-      "verificationStatus": "unverified",
-      "titleKo": "WEBTOON (WBTN) 2026년 3분기 실적 통화 대본 - The Motley Fool",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
       "id": "rss-83a3321c8d1c6077",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -225,6 +197,20 @@
       "titleKo": "웹툰 엔터테인먼트(WBTN) 3분기 실적, 예상치와 일치 - 야후 파이낸스",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-f53251363ea01a6b",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "Compared to Estimates, Webtoon (WBTN) Q3 Earnings: A Look at Key Metrics - Yahoo Finance",
+      "publishedAt": "2026-11-09",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYUNBV3J4Q3BLWkVvMFdLRG43bWduTnFqSC1fckpzazFnS2I2UGJCekVaaWllUDdUOGRPejFoNzh0NThRMVQwVlVxZVF1c2sxSGRiNHdKVWRKeWp0ZzE3WFhneUNFcXU0RWNRWXN1WWdSMGpPT09iaWRrRUdJUVpqbjFHN1ItZENhMXZVZ1JTWkg3ZzhRcEJqUVZiZkRraWZO?oc=5",
+      "source": "Yahoo Finance",
+      "verificationStatus": "unverified",
+      "titleKo": "Compared to Estimates, Webtoon (WBTN) Q3 Earnings: A Look at Key Metrics - Yahoo Finance",
+      "translationStatus": "unavailable",
+      "summary": "한국어 번역을 가져오지 못했습니다. RSS 제목 기준 자동 분류이며 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
       "id": "rss-1f8296dda09799c4",
