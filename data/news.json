@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-02T02:33:11.653062+00:00",
+  "updatedAt": "2026-12-03T02:46:07.578644+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
     {
-      "id": "rss-e92b244c93fa87c9",
+      "id": "rss-5b531df1899848c5",
       "competitor": "webtoon",
-      "type": "콘텐츠·IP",
-      "category": "콘텐츠·IP",
-      "title": "25 Best Webtoon Series Everyone Needs To Read - ScreenRant",
-      "publishedAt": "2026-11-29",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05bDFJWFJISEpBUHhLQVlpS3JOYmFPX19sMUxNRFZYdjlpWlVkUDNWa0lvMzA5cWhJajFZRmVHQWtEcVRKQk1FNWJCeUJDSldnYi1OUEFR?oc=5",
-      "source": "ScreenRant",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "WEBTOON CANVAS is Bringing Comics from Around the World to Global Readers - The Outerhaven",
+      "publishedAt": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNXy1aLURoRG9FZlhiWXZwRW1tWi1TN3FxclZaM3BYRElOd19BdDg5THdDdkRFejFhX1A0ZFJrbW5rVFotTDc2N0s1S2thSllIaDNHbUtBSEdOU0lnckhpV2NGZWNYV0hrQnZmaGFTcVYzb2JyUnFZeXR3QVNSdXJQZE1aOWc5OU9ab3hqLWx4NS1aWXlQUlFLYWQxOHlSbHByeFpXb3Bjbw?oc=5",
+      "source": "The Outerhaven",
       "verificationStatus": "unverified",
-      "titleKo": "25 Best Webtoon Series Everyone Needs To Read - ScreenRant",
-      "translationStatus": "unavailable",
-      "summary": "한국어 번역을 가져오지 못했습니다. RSS 제목 기준 자동 분류이며 기사 본문과 관련성은 검증되지 않았습니다."
+      "titleKo": "WEBTOON CANVAS는 전 세계의 만화를 전 세계 독자에게 제공합니다 - The Outerhaven",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
       "id": "rss-a90e6c59f26978df",
@@ -110,9 +110,9 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSkRNU1A1WV95ckNxOV9kY1djNjNzRjJvamdrWTdRQWk4WGRzaXdWNVl2Qk1HOU8xblVBbE9DWGU1ZDlPQkhMdTJRMDZOQW5mZ0lYUmEwZ2VaMHNXWGpVUmFBNmtRSmN5dHJKZWZXYi1SZ1RaV2F6RnRRVjdWVEItMzJvYjhON1NjS1piMko1Y2hqZXFFUzZSRUg1TTNpYjZVaExvblpUNUg4QQ?oc=5",
       "source": "Yahoo Finance",
       "verificationStatus": "unverified",
-      "titleKo": "Webtoon (WBTN) Reliance on International Sales: What Investors Need to Know - Yahoo Finance",
-      "translationStatus": "unavailable",
-      "summary": "한국어 번역을 가져오지 못했습니다. RSS 제목 기준 자동 분류이며 기사 본문과 관련성은 검증되지 않았습니다."
+      "titleKo": "웹툰(WBTN) 해외 판매 의존: 투자자가 알아야 할 사항 - Yahoo Finance",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
       "id": "rss-2828e8e163fff724",
@@ -199,18 +199,18 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-f53251363ea01a6b",
+      "id": "rss-6e7a70bb92a22f2d",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
       "category": "기타 업계 뉴스",
-      "title": "Compared to Estimates, Webtoon (WBTN) Q3 Earnings: A Look at Key Metrics - Yahoo Finance",
-      "publishedAt": "2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYUNBV3J4Q3BLWkVvMFdLRG43bWduTnFqSC1fckpzazFnS2I2UGJCekVaaWllUDdUOGRPejFoNzh0NThRMVQwVlVxZVF1c2sxSGRiNHdKVWRKeWp0ZzE3WFhneUNFcXU0RWNRWXN1WWdSMGpPT09iaWRrRUdJUVpqbjFHN1ItZENhMXZVZ1JTWkg3ZzhRcEJqUVZiZkRraWZO?oc=5",
-      "source": "Yahoo Finance",
+      "title": "Webtoon Entertainment rises 2.22% in Friday's session - Global Banking & Finance Review",
+      "publishedAt": "2026-11-06",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS1R0ejRGbTJtQTN5TjdBcjVPdjRyLWs0b1RpSWR3VUhPRGQ1b1Q1Z3B3b09rNk9JWHpFZ3dwNllta01rdXNIRnhDb2hoaXQ1bFdlbnFHZXdhSF9HelloTHVncjJxME1IaVZUb2ZjVTVwWEEzd0JaSzVkTzlrWTkxUFVLaDdRdE9nYmRycg?oc=5",
+      "source": "Global Banking & Finance Review",
       "verificationStatus": "unverified",
-      "titleKo": "Compared to Estimates, Webtoon (WBTN) Q3 Earnings: A Look at Key Metrics - Yahoo Finance",
-      "translationStatus": "unavailable",
-      "summary": "한국어 번역을 가져오지 못했습니다. RSS 제목 기준 자동 분류이며 기사 본문과 관련성은 검증되지 않았습니다."
+      "titleKo": "웹툰 엔터테인먼트는 금요일 세션에서 2.22% 상승 - Global Banking & Finance Review",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
       "id": "rss-1f8296dda09799c4",
