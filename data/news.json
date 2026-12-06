@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-05T07:55:24.772899+00:00",
+  "updatedAt": "2026-12-06T07:41:28.302757+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
+    {
+      "id": "rss-891cb78cba6d6a74",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "Marvel Unlimited shuts down as WEBTOON launches a replacement app - Online Tech Tips",
+      "publishedAt": "2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV1NWbUZRaGp6ZmtVRFFndC1lN0U3U2kzbENlSmh6TGJzNmZNbDU5eHZvbzBGZTJkOXlhdmNHSExPc0pwdkFwWURRcFRYWnJGV3gtcGVselhkaGhaSExyZkQwVmo4TnVEZWdvM2R0T0s5VjRDZ0RyRzJmV0dOTHNkMWhkOG9NMzVzcUZVaw?oc=5",
+      "source": "Online Tech Tips",
+      "verificationStatus": "unverified",
+      "titleKo": "WEBTOON이 대체 앱을 출시하면서 Marvel Unlimited 서비스 종료 - 온라인 기술 팁",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
     {
       "id": "rss-8a4b6fa01e033f73",
       "competitor": "webtoon",
@@ -17,17 +31,17 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-7916d106da0c0c2d",
+      "id": "rss-a90e6c59f26978df",
       "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "WEBTOON Entertainment Settlement Proposal Includes Governance Reforms - TradingView",
-      "publishedAt": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONThqM0dZN21tWVU4TlRRT2oyVGZxeWtfelpFTU0zQ0sxcDJXYU9DM0M3WjU0STlZOV85M1VGZHd0bm4xX05qdTF4eERuVFIzZTZCaVpIZXU0YTVILVVQLWZ3MDROS1NfTG51azFqNU1KX1lVVm1UUUd6M1lhakJJSmVEaHpRVXBUWk10UVRXbEJuNzlTN1NTQVdVTWd3NjNra1RKY2JPb0xRbG54NTY5ckNUc0JTUlBKY08tR1FGQWtndVpHVl9RVWdoQQ?oc=5",
-      "source": "TradingView",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "WEBTOON Officially Gives Marvel Comics Readers the Chance to Save Their Favorite Titles Forever - Comic Book Resources",
+      "publishedAt": "2026-11-25",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSU1TQThFNFBxRzBnRWlyS0JLbUN2Smk1bkVFNnRYa3Z0WTZ2TUhUWnZxUm8xRXZ2UnBMN2R4VW5IY281V0pKQTdXYjBoSFFrZHR3c2M2WlZQU1oxLXRid3U4dmg0WEdJUG1ubnB6UnRMTnQwWXZrRW5leE5RN1liekZPQnNjZURXRG1Gag?oc=5",
+      "source": "Comic Book Resources",
       "verificationStatus": "unverified",
-      "titleKo": "웹툰 엔터테인먼트 합의 제안에 거버넌스 개혁 포함 - TradingView",
-      "translationStatus": "machine_google",
+      "titleKo": "WEBTOON, 마블 코믹스 독자들에게 좋아하는 작품을 영원히 소장할 수 있는 기회 공식 제공 - Comic Book Resources",
+      "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
@@ -41,6 +55,20 @@
       "source": "Comic Book Resources",
       "verificationStatus": "unverified",
       "titleKo": "Marvel Comics의 새로운 웹툰 앱, 독자들의 모든 요구 사항을 충족 - Comic Book Resources",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-91e912535e1a234c",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "Marvel partners with WebToon for exciting new app - Bam Smack Pow",
+      "publishedAt": "2026-11-18",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HcXpoR3NuNlpBRnJkUHVQT1NEUzNET1VOeWFqb2JNTEdEWlRyRlhNTHlMUzRUdlVJT2xDRnBJN1NFSFd6SkRuNktzekljZlVxQlVJWUJiMldEMWxfaWFZalFJaHJfa1JmWTY0U1RxVTRaUQ?oc=5",
+      "source": "Bam Smack Pow",
+      "verificationStatus": "unverified",
+      "titleKo": "마블, 웹툰과 협력하여 흥미진진한 신규 앱 'Bam Smack Pow' 출시",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
@@ -157,20 +185,6 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-247d7bda56ed8785",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Webtoon Entertainment Q3 2026 Earnings Call Transcript - Benzinga",
-      "publishedAt": "2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTGhPZm9raU5KUWJQSXN0Uk13azRsNkphRUplamxmWjlsVzJOUGhrMXU2V1FZZDFYd1c1TUFNX3VZVDFvbXBYYjUxUHJXYjNjc3Y2bWtpUGV5NG8xanlmZ2k3NlBuQ1ZuOUZtdy1WTzMxdFNJQWtFZ3RycTFab2twMGRSa2kycHN0cFRDVGhOMTdWbHROMm84WklZaFpGWW9l?oc=5",
-      "source": "Benzinga",
-      "verificationStatus": "unverified",
-      "titleKo": "Webtoon Entertainment 2026년 3분기 실적 컨퍼런스 콜 녹취록 - Benzinga",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
       "id": "rss-fd04ee9bf49d95be",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -185,16 +199,30 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-83a3321c8d1c6077",
+      "id": "rss-247d7bda56ed8785",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
       "category": "기타 업계 뉴스",
-      "title": "WEBTOON Entertainment Q3 Earnings Call Highlights - Yahoo Finance",
+      "title": "Webtoon Entertainment Q3 2026 Earnings Call Transcript - Benzinga",
       "publishedAt": "2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTTNkODFzY1RUWkI1VFJicXBCUURFdG50LXFLVVgxRTB4RU9vcl8wUWZ1ek5yOWNyeUdTLTFZY28xSDBLdGdOMU1PR1dQTzNBQ0ZsRFRBb2VjTXlfbVJidGxsY25LMS1ocEo3SUt6Q1R4TzJvS3R2eFIyRENnZk90czJqRXV0UVJBSUVlS1NhdXFOMU5HNGJPVDlIVG84MDg4azZ6SjdR?oc=5",
-      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTGhPZm9raU5KUWJQSXN0Uk13azRsNkphRUplamxmWjlsVzJOUGhrMXU2V1FZZDFYd1c1TUFNX3VZVDFvbXBYYjUxUHJXYjNjc3Y2bWtpUGV5NG8xanlmZ2k3NlBuQ1ZuOUZtdy1WTzMxdFNJQWtFZ3RycTFab2twMGRSa2kycHN0cFRDVGhOMTdWbHROMm84WklZaFpGWW9l?oc=5",
+      "source": "Benzinga",
       "verificationStatus": "unverified",
-      "titleKo": "웹툰 엔터테인먼트 3분기 실적발표 하이라이트 - 야후 파이낸스",
+      "titleKo": "Webtoon Entertainment 2026년 3분기 실적 컨퍼런스 콜 녹취록 - Benzinga",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-3e405cd45ab6f64c",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "WEBTOON Entertainment Q3 Earnings Call Highlights - TradingView",
+      "publishedAt": "2026-11-09",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ05WQS1YVmtoWTFHb1U2ZDdIOWw5ZzdOOXJkd2M3UkMyekhBekFOOTRMdVAxMUFzWTBIaXFuUGJ0RG8wTTh5RnIwd1BOVGlTcm82bEZpN2VsWXhvMlJ1OHQwV2FvSXcxbFR4VzFhcWVMWEUtN0VCci1UaTl1aFVCVE5qZlZ4bnZtdjFsVUVLYjJLWjVhLWZUU3pwVURQbTF5dFA1d1hPZlY0Z0syZU40?oc=5",
+      "source": "TradingView",
+      "verificationStatus": "unverified",
+      "titleKo": "웹툰 엔터테인먼트 Q3 어닝콜 하이라이트 - TradingView",
       "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
@@ -209,34 +237,6 @@
       "source": "Yahoo Finance",
       "verificationStatus": "unverified",
       "titleKo": "예상치와 비교한 웹툰(WBTN) 3분기 실적: 주요 지표 살펴보기 - Yahoo Finance",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-6e7a70bb92a22f2d",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Webtoon Entertainment rises 2.22% in Friday's session - Global Banking & Finance Review",
-      "publishedAt": "2026-11-06",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS1R0ejRGbTJtQTN5TjdBcjVPdjRyLWs0b1RpSWR3VUhPRGQ1b1Q1Z3B3b09rNk9JWHpFZ3dwNllta01rdXNIRnhDb2hoaXQ1bFdlbnFHZXdhSF9HelloTHVncjJxME1IaVZUb2ZjVTVwWEEzd0JaSzVkTzlrWTkxUFVLaDdRdE9nYmRycg?oc=5",
-      "source": "Global Banking & Finance Review",
-      "verificationStatus": "unverified",
-      "titleKo": "웹툰 엔터테인먼트는 금요일 세션에서 2.22% 상승 - Global Banking & Finance Review",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-1f8296dda09799c4",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "The Remarried Empress: Webtoon's TV and Movie Adaptations in Hollywood - Variety",
-      "publishedAt": "2026-11-05",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb3BPSHM5Y25PV3h1dVg5MTZNWE9SWGVzZW85WHY2RUYtSTVYUHJKWGxoWlBhTENtTzZoZnNGcnE1ZHlPbUJaaXRRX1YyaGttdW5qM3F2ZHhiRUNFNkFiN1I2Z2VnOVlxdFpTQ1FQR094eEpIRnFoNHZrcE1uaV9zQzJVZDRrNm1kUWNaZ0NtMFhQeHlRRG1RblV3Yw?oc=5",
-      "source": "Variety",
-      "verificationStatus": "unverified",
-      "titleKo": "재혼한 여제: 할리우드의 웹툰 TV 및 영화 각색 - 버라이어티",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     }
