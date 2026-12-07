@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:41:28.302757+00:00",
+  "updatedAt": "2026-12-07T08:23:19.405562+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
     {
@@ -31,6 +31,20 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
+      "id": "rss-7916d106da0c0c2d",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "WEBTOON Entertainment Settlement Proposal Includes Governance Reforms - TradingView",
+      "publishedAt": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONThqM0dZN21tWVU4TlRRT2oyVGZxeWtfelpFTU0zQ0sxcDJXYU9DM0M3WjU0STlZOV85M1VGZHd0bm4xX05qdTF4eERuVFIzZTZCaVpIZXU0YTVILVVQLWZ3MDROS1NfTG51azFqNU1KX1lVVm1UUUd6M1lhakJJSmVEaHpRVXBUWk10UVRXbEJuNzlTN1NTQVdVTWd3NjNra1RKY2JPb0xRbG54NTY5ckNUc0JTUlBKY08tR1FGQWtndVpHVl9RVWdoQQ?oc=5",
+      "source": "TradingView",
+      "verificationStatus": "unverified",
+      "titleKo": "WEBTOON Entertainment 합의안에 거버넌스 개혁 포함 - TradingView",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
       "id": "rss-a90e6c59f26978df",
       "competitor": "webtoon",
       "type": "콘텐츠·IP",
@@ -55,20 +69,6 @@
       "source": "Comic Book Resources",
       "verificationStatus": "unverified",
       "titleKo": "Marvel Comics의 새로운 웹툰 앱, 독자들의 모든 요구 사항을 충족 - Comic Book Resources",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-91e912535e1a234c",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Marvel partners with WebToon for exciting new app - Bam Smack Pow",
-      "publishedAt": "2026-11-18",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HcXpoR3NuNlpBRnJkUHVQT1NEUzNET1VOeWFqb2JNTEdEWlRyRlhNTHlMUzRUdlVJT2xDRnBJN1NFSFd6SkRuNktzekljZlVxQlVJWUJiMldEMWxfaWFZalFJaHJfa1JmWTY0U1RxVTRaUQ?oc=5",
-      "source": "Bam Smack Pow",
-      "verificationStatus": "unverified",
-      "titleKo": "마블, 웹툰과 협력하여 흥미진진한 신규 앱 'Bam Smack Pow' 출시",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
@@ -129,31 +129,31 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-2828e8e163fff724",
-      "competitor": "manta",
-      "type": "콘텐츠·IP",
-      "category": "콘텐츠·IP",
-      "title": "Manta Opens Creator's Alley, a Self-Publishing Space for Independent Creators - Yahoo Finance",
-      "publishedAt": "2026-11-16",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLTR6aGJRNC04dXRqS00zOFI5OUxrUEU4NzFsRUxfQi0zU0sxTDRHNFJjaWRGR18zd3lzZ1g0bWNFQzUxRWtFVnFJVERmcXBxSWctdjR5VnVvS0V2clEtSFQ5WHZlNGRpQV9sazlRd3djeEVTSDg2cmZKTjZnVjFXejN6RlpWUEZSZDZHMldRTll0SmZrUDRZN2lUR003NVBT?oc=5",
-      "source": "Yahoo Finance",
-      "verificationStatus": "unverified",
-      "titleKo": "Manta, 독립 창작자들을 위한 자체 출판 공간인 Creator's Alley 오픈 - Yahoo Finance",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-a72ff194116c6688",
+      "id": "rss-b05d77c7c2d5dca1",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
       "category": "기타 업계 뉴스",
-      "title": "With Disney+ and Hulu’s Korean Romantic Epic ‘The Remarried Empress,’ Webtoon Entertainment Enters a New Phase in Hollywood - IMDb",
-      "publishedAt": "2026-11-14",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9mRzdPSFc1SEFhNDZ2c2dMUU1JVHJ1MEhfa1Q2bGlHTDc1dWJ4Zm1DV0ZDS2YzMHRvRTN5S1ZOUEllVEEyUkdKR2x3NUVSQQ?oc=5",
-      "source": "IMDb",
+      "title": "Webtoon (WBTN) Reliance on International Sales: What Investors Need to Know - Yahoo Finance",
+      "publishedAt": "2026-11-16",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSkRNU1A1WV95ckNxOV9kY1djNjNzRjJvamdrWTdRQWk4WGRzaXdWNVl2Qk1HOU8xblVBbE9DWGU1ZDlPQkhMdTJRMDZOQW5mZ0lYUmEwZ2VaMHNXWGpVUmFBNmtRSmN5dHJKZWZXYi1SZ1RaV2F6RnRRVjdWVEItMzJvYjhON1NjS1piMko1Y2hqZXFFUzZSRUg1TTNpYjZVaExvblpUNUg4QQ?oc=5",
+      "source": "Yahoo Finance",
       "verificationStatus": "unverified",
-      "titleKo": "디즈니+와 훌루의 한국 로맨틱 대작 '재혼황후'로 웹툰 엔터테인먼트, 할리우드에서 새로운 국면 진입 - IMDb",
-      "translationStatus": "machine_google",
+      "titleKo": "웹툰(WBTN)의 해외 매출 의존도: 투자자가 알아야 할 사항 - Yahoo Finance",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-902a9bf7861f354e",
+      "competitor": "manta",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "Manta Opens Creator's Alley, a Self-Publishing Space for Independent Creators [2026-11-16] - Anime News Network",
+      "publishedAt": "2026-11-16",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNnl4LVpXLTZsaU1fbWpVU2VOM1pKNWhWZi02S2hfdlhsRWl2Rkx5U0lDWjhQYm9yaWRYQnZIOXVLdTR5MVM1RUxhQVBHV2NpbGNPV0twRF9LZFhndGhPUjE2S0xmbXhHa3BYYkw0cWFVTXZxaUZwazJBcXQ0M3RLUkg1WTJvRWJMeUJKX1VWYkNWTU1ETDlMRmR1Njd4bk50SWtFWTdEczM2QnZiek15c2dxQnRLTVJDVnQ3X0I0V28zcHE1T0stNGNzR2tWVTlQVzF6c3ZlUQ?oc=5",
+      "source": "Anime News Network",
+      "verificationStatus": "unverified",
+      "titleKo": "Manta, 독립 크리에이터를 위한 자체 출판 공간 '크리에이터스 앨리' 개설 [2026-11-16] - 애니메이션 뉴스 네트워크",
+      "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
