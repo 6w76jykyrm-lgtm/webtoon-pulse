@@ -1,21 +1,7 @@
 {
-  "updatedAt": "2026-12-07T08:23:19.405562+00:00",
+  "updatedAt": "2026-12-08T10:58:55.857297+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
-    {
-      "id": "rss-891cb78cba6d6a74",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Marvel Unlimited shuts down as WEBTOON launches a replacement app - Online Tech Tips",
-      "publishedAt": "2026-12-05",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV1NWbUZRaGp6ZmtVRFFndC1lN0U3U2kzbENlSmh6TGJzNmZNbDU5eHZvbzBGZTJkOXlhdmNHSExPc0pwdkFwWURRcFRYWnJGV3gtcGVselhkaGhaSExyZkQwVmo4TnVEZWdvM2R0T0s5VjRDZ0RyRzJmV0dOTHNkMWhkOG9NMzVzcUZVaw?oc=5",
-      "source": "Online Tech Tips",
-      "verificationStatus": "unverified",
-      "titleKo": "WEBTOON이 대체 앱을 출시하면서 Marvel Unlimited 서비스 종료 - 온라인 기술 팁",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
     {
       "id": "rss-8a4b6fa01e033f73",
       "competitor": "webtoon",
@@ -41,20 +27,6 @@
       "source": "TradingView",
       "verificationStatus": "unverified",
       "titleKo": "WEBTOON Entertainment 합의안에 거버넌스 개혁 포함 - TradingView",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-a90e6c59f26978df",
-      "competitor": "webtoon",
-      "type": "콘텐츠·IP",
-      "category": "콘텐츠·IP",
-      "title": "WEBTOON Officially Gives Marvel Comics Readers the Chance to Save Their Favorite Titles Forever - Comic Book Resources",
-      "publishedAt": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSU1TQThFNFBxRzBnRWlyS0JLbUN2Smk1bkVFNnRYa3Z0WTZ2TUhUWnZxUm8xRXZ2UnBMN2R4VW5IY281V0pKQTdXYjBoSFFrZHR3c2M2WlZQU1oxLXRid3U4dmg0WEdJUG1ubnB6UnRMTnQwWXZrRW5leE5RN1liekZPQnNjZURXRG1Gag?oc=5",
-      "source": "Comic Book Resources",
-      "verificationStatus": "unverified",
-      "titleKo": "WEBTOON, 마블 코믹스 독자들에게 좋아하는 작품을 영원히 소장할 수 있는 기회 공식 제공 - Comic Book Resources",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
@@ -101,20 +73,6 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-0f81dc7e14092318",
-      "competitor": "webtoon",
-      "type": "비즈니스·전략",
-      "category": "비즈니스·전략",
-      "title": "Marvel Unlimited Webtoon Reader Launch: Not All Tablets, No Screencaps - Bleeding Cool News",
-      "publishedAt": "2026-11-16",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLW44aThNR28xSjhrUW5ZaV9id3VNWkZ1RnFTd3B0ZkYtXzRRQ0dhb3RJVTlBdTFqcUJFQ21FWmpxRlNqYzJUS0ZwbmZHTHoza3ItTWxZT3poQVExUkNlN3JHV2FsNi1heUhkTGxGRnlEdXRNLWNfb09jTkVwRGVzckEzOTd1aWlCZm1EY3o2cDVJVHlTMksyY25VcXN4cG9MYWZF?oc=5",
-      "source": "Bleeding Cool News",
-      "verificationStatus": "unverified",
-      "titleKo": "Marvel Unlimited 웹툰 리더 출시: 모든 태블릿이 아닌, 스크린캡 없음 - Bleeding Cool News",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
       "id": "rss-04214b7162fc060d",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -129,6 +87,20 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
+      "id": "rss-0f81dc7e14092318",
+      "competitor": "webtoon",
+      "type": "비즈니스·전략",
+      "category": "비즈니스·전략",
+      "title": "Marvel Unlimited Webtoon Reader Launch: Not All Tablets, No Screencaps - Bleeding Cool News",
+      "publishedAt": "2026-11-16",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLW44aThNR28xSjhrUW5ZaV9id3VNWkZ1RnFTd3B0ZkYtXzRRQ0dhb3RJVTlBdTFqcUJFQ21FWmpxRlNqYzJUS0ZwbmZHTHoza3ItTWxZT3poQVExUkNlN3JHV2FsNi1heUhkTGxGRnlEdXRNLWNfb09jTkVwRGVzckEzOTd1aWlCZm1EY3o2cDVJVHlTMksyY25VcXN4cG9MYWZF?oc=5",
+      "source": "Bleeding Cool News",
+      "verificationStatus": "unverified",
+      "titleKo": "Marvel Unlimited 웹툰 리더 출시: 모든 태블릿이 아닌, 스크린캡 없음 - Bleeding Cool News",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
       "id": "rss-b05d77c7c2d5dca1",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -139,6 +111,20 @@
       "source": "Yahoo Finance",
       "verificationStatus": "unverified",
       "titleKo": "웹툰(WBTN)의 해외 매출 의존도: 투자자가 알아야 할 사항 - Yahoo Finance",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-d405042e6217320b",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "Webtoon Board Reaches Shareholder Deal in IPO Derivative Lawsuit - Bloomberg Law News",
+      "publishedAt": "2026-11-16",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPampSaEhxWVhTazg2enowSW83bXRzQm9GQWZuVFBiLUxtR3k0S1lXZEZCVk5tcXM2WUdCaThSQTg2S1Y5VFJkUnZReUhsM0dkU3RoYUhydGIyMjBoZDQ4aVRQQkRrbTA3R3VMamZ3R2F5ZWJwRF9vd2FxWnpSRExzMVRvOUktb05Zdjg1Q2RiRDVhUWYyX1lDNXdRMmRIWXFtT2d0amRqbHRnRVl4R2c?oc=5",
+      "source": "Bloomberg Law News",
+      "verificationStatus": "unverified",
+      "titleKo": "웹툰 보드, IPO 파생 상품 소송에서 주주 합의 도출 - 블룸버그 법률 뉴스",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
@@ -224,6 +210,20 @@
       "verificationStatus": "unverified",
       "titleKo": "웹툰 엔터테인먼트 Q3 어닝콜 하이라이트 - TradingView",
       "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-8a73dec158fe42ef",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "Webtoon Entertainment Q3 Revenue Falls 4% Despite South Korea Growth, Weighed Down by Japan and IP - BigGo Finance",
+      "publishedAt": "2026-11-09",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3UnZ3TE5xU21yQ000djBPR2dXZGxfMzNidjV2Rm96NUVBM2Y4bFNucy1oNDNkNUk5bHB5NDFOc2daUXMzNnI0MDVNbEotWVNIcTRzajB1cmN3MlpFY0IxbWdHcUNLcEhrZmVjV1ZMc2R1QXBmdVE?oc=5",
+      "source": "BigGo Finance",
+      "verificationStatus": "unverified",
+      "titleKo": "Webtoon Entertainment, 한국 매출 성장에도 불구하고 일본 및 IP 부진으로 3분기 매출 4% 감소 - BigGo Finance",
+      "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
