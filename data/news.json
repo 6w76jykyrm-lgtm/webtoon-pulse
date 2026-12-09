@@ -1,7 +1,35 @@
 {
-  "updatedAt": "2026-12-08T10:58:55.857297+00:00",
+  "updatedAt": "2026-12-09T11:33:52.603485+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
+    {
+      "id": "rss-1a4eb1b850d80dfc",
+      "competitor": "webtoon",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "WEBTOON Officially Targets 138 Manga Piracy Sites in Major New Crackdown - Comic Book Resources",
+      "publishedAt": "2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rUkUyaXBHM1VDbWllTzF4WmZtYm56ejlxb0tjcURZbm9ZNWl4anRNOVFscThsUDl5NUI5ZGk4d3dRY1J6c1EtYkRUbVhPZllLeTJHMlVMaHFUd3NRanNjUnQ4U1E1ZW5EMkFUdmpB?oc=5",
+      "source": "Comic Book Resources",
+      "verificationStatus": "unverified",
+      "titleKo": "WEBTOON, 대대적인 단속을 통해 138개 만화 불법 복제 사이트를 공식적으로 겨냥 - Comic Book Resources",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-d898278560161147",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "WEBTOON Entertainment Inc. Announces Summary Notice of Pendency and Proposed Settlement of Stockholder Derivative Actions - Yahoo Finance",
+      "publishedAt": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVDE2c3JhQ2RqUEd3Tk9qUzVqYnNfSU1IZ00zZzh5Xy10M2UwMHU5TFAxUHhlVU10U21wNE94WHg5b1M1RWRCRlh5ZFFlaGlnVXNxSnRXaTdpYnQ5S2RKSmdScmpCS0ZncHhCV2ZieWozVk1qZWVaRjdYQmI4Q1JZTjJyeGZkbW5oYjV2b2IzelJ1UVJ3S2hYMW0xTVVXM2I5XzUxTTdEZ1BhNGh4?oc=5",
+      "source": "Yahoo Finance",
+      "verificationStatus": "unverified",
+      "titleKo": "WEBTOON Entertainment Inc., 주주 파생 소송의 계류 및 제안된 합의에 대한 요약 공고 발표 - Yahoo Finance",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
     {
       "id": "rss-8a4b6fa01e033f73",
       "competitor": "webtoon",
@@ -27,6 +55,34 @@
       "source": "TradingView",
       "verificationStatus": "unverified",
       "titleKo": "WEBTOON Entertainment 합의안에 거버넌스 개혁 포함 - TradingView",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-3b867a85aaf97ec3",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "World Webtoon Festival brings hit digital comics off screen - The Korea Times",
+      "publishedAt": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYzJzTGQydHY4R2dtUGlHQ2tiZjhKdEJ2ajljdlR2ZzlmUTducUZGVFdiU1Z6Y1A4aWY4bFpFTUpaTEN2NWhwalB4S3k1QUJsei1rdTFaSUU0dzlpNV93elFtTkcwT05EN0g5OEtRQ3BScFZ0UkZLVUFZSUVNQWxwRDg5Wml4OWVpQW5adjFYSnpQQm04elVRY2F3QTlpOF83ZmxWaEFUcXFpNFVsRVNxUlZmRF9DbUhNc2tEMVNn0gHDAUFVX3lxTE1WZUVxZGVHU3dPRFkyUEF5dTBERXljMmRrWVhQRThiT1hXYlBSVVg3dUJNSE1hUkZha2EyTDNMTXNEVmpSeFdlY0wtOHd1WFRwdUNuNlVVMHlRYm5uazFUU0JQVEVxZnBWLTN0TG52LVNmSkZRMmFmOEllQ29nZC15Rk44eHd6RVoxOERiSjFXRmFFdGVGWUZMYTU3c2FBODd2UlZIZENCa2l6YUJnU1dBbUJxcFFmWGI3S2t4YU9YTktZYw?oc=5",
+      "source": "The Korea Times",
+      "verificationStatus": "unverified",
+      "titleKo": "월드 웹툰 페스티벌, 인기 디지털 만화를 스크린 밖으로 - 코리아타임스",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-a90e6c59f26978df",
+      "competitor": "webtoon",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "WEBTOON Officially Gives Marvel Comics Readers the Chance to Save Their Favorite Titles Forever - Comic Book Resources",
+      "publishedAt": "2026-11-25",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSU1TQThFNFBxRzBnRWlyS0JLbUN2Smk1bkVFNnRYa3Z0WTZ2TUhUWnZxUm8xRXZ2UnBMN2R4VW5IY281V0pKQTdXYjBoSFFrZHR3c2M2WlZQU1oxLXRid3U4dmg0WEdJUG1ubnB6UnRMTnQwWXZrRW5leE5RN1liekZPQnNjZURXRG1Gag?oc=5",
+      "source": "Comic Book Resources",
+      "verificationStatus": "unverified",
+      "titleKo": "WEBTOON, 마블 코믹스 독자들에게 좋아하는 작품을 영원히 소장할 수 있는 기회 공식 제공 - Comic Book Resources",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
@@ -101,20 +157,6 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-b05d77c7c2d5dca1",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Webtoon (WBTN) Reliance on International Sales: What Investors Need to Know - Yahoo Finance",
-      "publishedAt": "2026-11-16",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSkRNU1A1WV95ckNxOV9kY1djNjNzRjJvamdrWTdRQWk4WGRzaXdWNVl2Qk1HOU8xblVBbE9DWGU1ZDlPQkhMdTJRMDZOQW5mZ0lYUmEwZ2VaMHNXWGpVUmFBNmtRSmN5dHJKZWZXYi1SZ1RaV2F6RnRRVjdWVEItMzJvYjhON1NjS1piMko1Y2hqZXFFUzZSRUg1TTNpYjZVaExvblpUNUg4QQ?oc=5",
-      "source": "Yahoo Finance",
-      "verificationStatus": "unverified",
-      "titleKo": "웹툰(WBTN)의 해외 매출 의존도: 투자자가 알아야 할 사항 - Yahoo Finance",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
       "id": "rss-d405042e6217320b",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -125,6 +167,20 @@
       "source": "Bloomberg Law News",
       "verificationStatus": "unverified",
       "titleKo": "웹툰 보드, IPO 파생 상품 소송에서 주주 합의 도출 - 블룸버그 법률 뉴스",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-b05d77c7c2d5dca1",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "Webtoon (WBTN) Reliance on International Sales: What Investors Need to Know - Yahoo Finance",
+      "publishedAt": "2026-11-16",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSkRNU1A1WV95ckNxOV9kY1djNjNzRjJvamdrWTdRQWk4WGRzaXdWNVl2Qk1HOU8xblVBbE9DWGU1ZDlPQkhMdTJRMDZOQW5mZ0lYUmEwZ2VaMHNXWGpVUmFBNmtRSmN5dHJKZWZXYi1SZ1RaV2F6RnRRVjdWVEItMzJvYjhON1NjS1piMko1Y2hqZXFFUzZSRUg1TTNpYjZVaExvblpUNUg4QQ?oc=5",
+      "source": "Yahoo Finance",
+      "verificationStatus": "unverified",
+      "titleKo": "웹툰(WBTN)의 해외 매출 의존도: 투자자가 알아야 할 사항 - Yahoo Finance",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
@@ -143,20 +199,6 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-3e72c4b88ff6886d",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "British Marvel Webtoon Customers Overcharged, VAT Tax Refunds Issued - Bleeding Cool News",
-      "publishedAt": "2026-11-11",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVHNWWk9VcnVEbkkxcFVScE5UMkFlbVpqNGczLU9IZ1pMVFZ6b0M5djc5OEtnTGVUM3c4Q29TU1I5NWhsZ3RnNzQyd3MwU19EbVR3MFN4dWhPa3p4VFhxR0Z2MTNJcTRWU2UyMTlYd0pSOS1wMkhhVmY4R0tjQzdnWUl5ejE0ZmtaM2pJX1dId0ZRYW1DZEswZ3VwbGdtbkxyaGc?oc=5",
-      "source": "Bleeding Cool News",
-      "verificationStatus": "unverified",
-      "titleKo": "영국 마블 웹툰 고객에게 과다 청구, 부가가치세 환급 처리 - Bleeding Cool News",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
       "id": "rss-3c18b7c913d3a4de",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -171,30 +213,16 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-fd04ee9bf49d95be",
+      "id": "rss-3e72c4b88ff6886d",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
       "category": "기타 업계 뉴스",
-      "title": "Webtoon Entertainment (WBTN) Q3 Earnings Match Estimates - Yahoo Finance",
-      "publishedAt": "2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTkxHRXRSeXNuRUp3RXRCaGlFX0VwQmJJRDBsdlB5aFZMbU1ET2d5ZC1kamRpTkZtUnIyWi1SblE5M2VCVWpkclhiQzhnM2w2c3BDbXNPalhobURza3JzcWN2ZHhWWGRpb0Y4MmNiNlB4R0tqamVfTFZnbHd2WWVlUGRKcFhmU09LUnlYWUFCTUhENnpQZzFELXNXY3J6TGZmU0ZYUEhB?oc=5",
-      "source": "Yahoo Finance",
+      "title": "British Marvel Webtoon Customers Overcharged, VAT Tax Refunds Issued - Bleeding Cool News",
+      "publishedAt": "2026-11-11",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVHNWWk9VcnVEbkkxcFVScE5UMkFlbVpqNGczLU9IZ1pMVFZ6b0M5djc5OEtnTGVUM3c4Q29TU1I5NWhsZ3RnNzQyd3MwU19EbVR3MFN4dWhPa3p4VFhxR0Z2MTNJcTRWU2UyMTlYd0pSOS1wMkhhVmY4R0tjQzdnWUl5ejE0ZmtaM2pJX1dId0ZRYW1DZEswZ3VwbGdtbkxyaGc?oc=5",
+      "source": "Bleeding Cool News",
       "verificationStatus": "unverified",
-      "titleKo": "웹툰 엔터테인먼트(WBTN) 3분기 실적, 예상치와 일치 - 야후 파이낸스",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-247d7bda56ed8785",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Webtoon Entertainment Q3 2026 Earnings Call Transcript - Benzinga",
-      "publishedAt": "2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNTGhPZm9raU5KUWJQSXN0Uk13azRsNkphRUplamxmWjlsVzJOUGhrMXU2V1FZZDFYd1c1TUFNX3VZVDFvbXBYYjUxUHJXYjNjc3Y2bWtpUGV5NG8xanlmZ2k3NlBuQ1ZuOUZtdy1WTzMxdFNJQWtFZ3RycTFab2twMGRSa2kycHN0cFRDVGhOMTdWbHROMm84WklZaFpGWW9l?oc=5",
-      "source": "Benzinga",
-      "verificationStatus": "unverified",
-      "titleKo": "Webtoon Entertainment 2026년 3분기 실적 컨퍼런스 콜 녹취록 - Benzinga",
+      "titleKo": "영국 마블 웹툰 고객에게 과다 청구, 부가가치세 환급 처리 - Bleeding Cool News",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
@@ -204,40 +232,12 @@
       "type": "기타 업계 뉴스",
       "category": "기타 업계 뉴스",
       "title": "WEBTOON Entertainment Q3 Earnings Call Highlights - TradingView",
-      "publishedAt": "2026-11-09",
+      "publishedAt": "2026-11-10",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ05WQS1YVmtoWTFHb1U2ZDdIOWw5ZzdOOXJkd2M3UkMyekhBekFOOTRMdVAxMUFzWTBIaXFuUGJ0RG8wTTh5RnIwd1BOVGlTcm82bEZpN2VsWXhvMlJ1OHQwV2FvSXcxbFR4VzFhcWVMWEUtN0VCci1UaTl1aFVCVE5qZlZ4bnZtdjFsVUVLYjJLWjVhLWZUU3pwVURQbTF5dFA1d1hPZlY0Z0syZU40?oc=5",
       "source": "TradingView",
       "verificationStatus": "unverified",
       "titleKo": "웹툰 엔터테인먼트 Q3 어닝콜 하이라이트 - TradingView",
       "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-8a73dec158fe42ef",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Webtoon Entertainment Q3 Revenue Falls 4% Despite South Korea Growth, Weighed Down by Japan and IP - BigGo Finance",
-      "publishedAt": "2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3UnZ3TE5xU21yQ000djBPR2dXZGxfMzNidjV2Rm96NUVBM2Y4bFNucy1oNDNkNUk5bHB5NDFOc2daUXMzNnI0MDVNbEotWVNIcTRzajB1cmN3MlpFY0IxbWdHcUNLcEhrZmVjV1ZMc2R1QXBmdVE?oc=5",
-      "source": "BigGo Finance",
-      "verificationStatus": "unverified",
-      "titleKo": "Webtoon Entertainment, 한국 매출 성장에도 불구하고 일본 및 IP 부진으로 3분기 매출 4% 감소 - BigGo Finance",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-f53251363ea01a6b",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Compared to Estimates, Webtoon (WBTN) Q3 Earnings: A Look at Key Metrics - Yahoo Finance",
-      "publishedAt": "2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYUNBV3J4Q3BLWkVvMFdLRG43bWduTnFqSC1fckpzazFnS2I2UGJCekVaaWllUDdUOGRPejFoNzh0NThRMVQwVlVxZVF1c2sxSGRiNHdKVWRKeWp0ZzE3WFhneUNFcXU0RWNRWXN1WWdSMGpPT09iaWRrRUdJUVpqbjFHN1ItZENhMXZVZ1JTWkg3ZzhRcEJqUVZiZkRraWZO?oc=5",
-      "source": "Yahoo Finance",
-      "verificationStatus": "unverified",
-      "titleKo": "예상치와 비교한 웹툰(WBTN) 3분기 실적: 주요 지표 살펴보기 - Yahoo Finance",
-      "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     }
   ]
