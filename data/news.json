@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:33:52.603485+00:00",
+  "updatedAt": "2026-12-10T14:32:17.256124+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
     {
@@ -14,6 +14,20 @@
       "verificationStatus": "unverified",
       "titleKo": "WEBTOON, 대대적인 단속을 통해 138개 만화 불법 복제 사이트를 공식적으로 겨냥 - Comic Book Resources",
       "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-891cb78cba6d6a74",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "Marvel Unlimited shuts down as WEBTOON launches a replacement app - Online Tech Tips",
+      "publishedAt": "2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV1NWbUZRaGp6ZmtVRFFndC1lN0U3U2kzbENlSmh6TGJzNmZNbDU5eHZvbzBGZTJkOXlhdmNHSExPc0pwdkFwWURRcFRYWnJGV3gtcGVselhkaGhaSExyZkQwVmo4TnVEZWdvM2R0T0s5VjRDZ0RyRzJmV0dOTHNkMWhkOG9NMzVzcUZVaw?oc=5",
+      "source": "Online Tech Tips",
+      "verificationStatus": "unverified",
+      "titleKo": "WEBTOON이 대체 앱을 출시함에 따라 Marvel Unlimited가 종료됩니다 - 온라인 기술 팁",
+      "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
@@ -73,6 +87,20 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
+      "id": "rss-e92b244c93fa87c9",
+      "competitor": "webtoon",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "25 Best Webtoon Series Everyone Needs To Read - ScreenRant",
+      "publishedAt": "2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05bDFJWFJISEpBUHhLQVlpS3JOYmFPX19sMUxNRFZYdjlpWlVkUDNWa0lvMzA5cWhJajFZRmVHQWtEcVRKQk1FNWJCeUJDSldnYi1OUEFR?oc=5",
+      "source": "ScreenRant",
+      "verificationStatus": "unverified",
+      "titleKo": "모두가 읽어야 할 최고의 웹툰 시리즈 25개 - ScreenRant",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
       "id": "rss-a90e6c59f26978df",
       "competitor": "webtoon",
       "type": "콘텐츠·IP",
@@ -129,6 +157,20 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
+      "id": "rss-1e677da1ffc15f19",
+      "competitor": "manta",
+      "type": "비즈니스·전략",
+      "category": "비즈니스·전략",
+      "title": "Ridi launches free Manta space for independent creators, plans monetization - Chosunbiz",
+      "publishedAt": "2026-11-17",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5pV2NlNHMwVGVaclk2QWR3Um5aeUF0c2cwRXZDcHR2TnpaamVDWGlJSW12cGUydjV6Qkg4LUNTVnJQS0hXejFBV2pEWl9mOUFMZXYzS3BZc3ZsUTNwbjBuUE5OT1NuS0dYLUpYbHd5eWlLbTE1ZXdFb0F30gGOAUFVX3lxTE13b1haR3NxNjlsYUdub0VuejhGbERHU2tkS2ZWTjN1RVFwS0RGZWVTbXZ3a0FleExpMzJ2RFZzS2c2VnVwOE9QQnBrVjZrS2dUWERfQ3E1VERCMUtndl9fRlZ2WUkxTXdvLXlKUW9GQTJjYnJsM19PV0U4RlJ6anZrQTJOWGJFOE5KZVNMZmc?oc=5",
+      "source": "Chosunbiz",
+      "verificationStatus": "unverified",
+      "titleKo": "리디, 독립 창작자를 위한 무료 만타 공간 출시, 수익화 계획 - 조선비즈",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
       "id": "rss-04214b7162fc060d",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -167,20 +209,6 @@
       "source": "Bloomberg Law News",
       "verificationStatus": "unverified",
       "titleKo": "웹툰 보드, IPO 파생 상품 소송에서 주주 합의 도출 - 블룸버그 법률 뉴스",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-b05d77c7c2d5dca1",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Webtoon (WBTN) Reliance on International Sales: What Investors Need to Know - Yahoo Finance",
-      "publishedAt": "2026-11-16",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSkRNU1A1WV95ckNxOV9kY1djNjNzRjJvamdrWTdRQWk4WGRzaXdWNVl2Qk1HOU8xblVBbE9DWGU1ZDlPQkhMdTJRMDZOQW5mZ0lYUmEwZ2VaMHNXWGpVUmFBNmtRSmN5dHJKZWZXYi1SZ1RaV2F6RnRRVjdWVEItMzJvYjhON1NjS1piMko1Y2hqZXFFUzZSRUg1TTNpYjZVaExvblpUNUg4QQ?oc=5",
-      "source": "Yahoo Finance",
-      "verificationStatus": "unverified",
-      "titleKo": "웹툰(WBTN)의 해외 매출 의존도: 투자자가 알아야 할 사항 - Yahoo Finance",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
@@ -224,20 +252,6 @@
       "verificationStatus": "unverified",
       "titleKo": "영국 마블 웹툰 고객에게 과다 청구, 부가가치세 환급 처리 - Bleeding Cool News",
       "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-3e405cd45ab6f64c",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "WEBTOON Entertainment Q3 Earnings Call Highlights - TradingView",
-      "publishedAt": "2026-11-10",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZ05WQS1YVmtoWTFHb1U2ZDdIOWw5ZzdOOXJkd2M3UkMyekhBekFOOTRMdVAxMUFzWTBIaXFuUGJ0RG8wTTh5RnIwd1BOVGlTcm82bEZpN2VsWXhvMlJ1OHQwV2FvSXcxbFR4VzFhcWVMWEUtN0VCci1UaTl1aFVCVE5qZlZ4bnZtdjFsVUVLYjJLWjVhLWZUU3pwVURQbTF5dFA1d1hPZlY0Z0syZU40?oc=5",
-      "source": "TradingView",
-      "verificationStatus": "unverified",
-      "titleKo": "웹툰 엔터테인먼트 Q3 어닝콜 하이라이트 - TradingView",
-      "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     }
   ]
