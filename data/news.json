@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-10T14:32:17.256124+00:00",
+  "updatedAt": "2026-12-11T15:15:08.035822+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
+    {
+      "id": "rss-363d90a700f460b4",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "WEBTOON at raymond james tmt and consumer conference: growth push - Investing.com",
+      "publishedAt": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmluMEdZSEdESmhNTUJuQkc2VENEZGtSVi1HWlRtX3JpSjhaNHU3Y0cwYWZISk9MeEJrVEpXemE4aktTTFNtSzRUcThoWGk3T2tlMlA3N0NHODJ2Vk5RVUhjUG41dkloS2JHM1dGelpFbTFXZFluZ0pSeWRXZHpfT1o1eHNQM0VxWElSWXNCd0xjLTljcEZxalpRVEgtUlBGaGlYN3c2UFViNHp4NHNrM3VCeHJSS1UycDNRMw?oc=5",
+      "source": "Investing.com",
+      "verificationStatus": "unverified",
+      "titleKo": "레이먼드 제임스 TMT 및 소비자 컨퍼런스의 웹툰: 성장 추진 - Investing.com",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
     {
       "id": "rss-1a4eb1b850d80dfc",
       "competitor": "webtoon",
@@ -14,20 +28,6 @@
       "verificationStatus": "unverified",
       "titleKo": "WEBTOON, 대대적인 단속을 통해 138개 만화 불법 복제 사이트를 공식적으로 겨냥 - Comic Book Resources",
       "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-891cb78cba6d6a74",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Marvel Unlimited shuts down as WEBTOON launches a replacement app - Online Tech Tips",
-      "publishedAt": "2026-12-05",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV1NWbUZRaGp6ZmtVRFFndC1lN0U3U2kzbENlSmh6TGJzNmZNbDU5eHZvbzBGZTJkOXlhdmNHSExPc0pwdkFwWURRcFRYWnJGV3gtcGVselhkaGhaSExyZkQwVmo4TnVEZWdvM2R0T0s5VjRDZ0RyRzJmV0dOTHNkMWhkOG9NMzVzcUZVaw?oc=5",
-      "source": "Online Tech Tips",
-      "verificationStatus": "unverified",
-      "titleKo": "WEBTOON이 대체 앱을 출시함에 따라 Marvel Unlimited가 종료됩니다 - 온라인 기술 팁",
-      "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
@@ -84,6 +84,34 @@
       "verificationStatus": "unverified",
       "titleKo": "월드 웹툰 페스티벌, 인기 디지털 만화를 스크린 밖으로 - 코리아타임스",
       "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-88f182c76d1c4d02",
+      "competitor": "webtoon",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "WEBTOON Officially Gives Creators Across the Globe Access to Some of the Best Tools of All Time - Comic Book Resources",
+      "publishedAt": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjN3M4ZTFUTFhIZ0t2S2NtaWRiSFkwVGZiTnpUSGF3Y2lSLWtkUkJtajhic0Q4ZElKb2hYbUQyaTEyRW9KX0RwWldlaTcxV2kzTndFTTEzM2VzSlJOSUVEd2c3RDVGc0N0ZzNHX2pn?oc=5",
+      "source": "Comic Book Resources",
+      "verificationStatus": "unverified",
+      "titleKo": "WEBTOON은 공식적으로 전 세계 제작자에게 역대 최고의 도구에 대한 액세스를 제공합니다 - 만화책 리소스",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-a00bfd4c5bb7b9df",
+      "competitor": "webtoon",
+      "type": "비즈니스·전략",
+      "category": "비즈니스·전략",
+      "title": "WEBTOON Completes Acquisition of 60% Stake in RI Games Holdings - TradingView",
+      "publishedAt": "2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVFU1STlkTHZ5U1B6TERnTmxUSktfQ3VNbzE2TVR3QWVpMjNqaGY1bFZHNngyME5TNGxJVW9ldEQ2d0ZxQXoyZUhPQ0l4N3JNWDZ3QThkWXRnbkViUVdHRXVnaTV5QlJmM3RUVkQ5T0FzNGdZaGtvTVVxZXVOSEszV2JaRlJJeFVvbFBWdm1Rc0MyWmRyZ3NTanZOS2F0eFFJUjYxNDRNUU5TY3pMU0loUmJrWVJpZnh3RW43MG4xaWw0UQ?oc=5",
+      "source": "TradingView",
+      "verificationStatus": "unverified",
+      "titleKo": "WEBTOON, RI Games Holdings 지분 60% 인수 완료 - TradingView",
+      "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
@@ -223,34 +251,6 @@
       "source": "Anime News Network",
       "verificationStatus": "unverified",
       "titleKo": "Manta, 독립 크리에이터를 위한 자체 출판 공간 '크리에이터스 앨리' 개설 [2026-11-16] - 애니메이션 뉴스 네트워크",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-3c18b7c913d3a4de",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Webtoon: Marvel Is Giving This Overlooked Turnaround A Deadline - Seeking Alpha",
-      "publishedAt": "2026-11-11",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQTdMVHBfbGFBN1lkS3ZxeEk3S0FUNWJoV1VwSy1MUFdpOTdQM01WOXFySUFIVmVsUjVxSnltS1NfWVBBSDNUc0s0OUp2TGtyb0RFbDcwRlppWWJXamQ0N18weE1seG1tT3EyX09kbEQwM2MzZWZLZF8zbmstZ01SaUhuOXNmekRtWXJGZmdEenNIclRmVEdxQ09TUUozTnZDUkNDYXdB?oc=5",
-      "source": "Seeking Alpha",
-      "verificationStatus": "unverified",
-      "titleKo": "웹툰: 마블, 이 주목받지 못한 반전을 마감 시한에 맞추다 - 시킹 알파(Seeking Alpha)",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-3e72c4b88ff6886d",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "British Marvel Webtoon Customers Overcharged, VAT Tax Refunds Issued - Bleeding Cool News",
-      "publishedAt": "2026-11-11",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVHNWWk9VcnVEbkkxcFVScE5UMkFlbVpqNGczLU9IZ1pMVFZ6b0M5djc5OEtnTGVUM3c4Q29TU1I5NWhsZ3RnNzQyd3MwU19EbVR3MFN4dWhPa3p4VFhxR0Z2MTNJcTRWU2UyMTlYd0pSOS1wMkhhVmY4R0tjQzdnWUl5ejE0ZmtaM2pJX1dId0ZRYW1DZEswZ3VwbGdtbkxyaGc?oc=5",
-      "source": "Bleeding Cool News",
-      "verificationStatus": "unverified",
-      "titleKo": "영국 마블 웹툰 고객에게 과다 청구, 부가가치세 환급 처리 - Bleeding Cool News",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     }
