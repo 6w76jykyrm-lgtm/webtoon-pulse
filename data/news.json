@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T13:32:27.969944+00:00",
+  "updatedAt": "2026-12-14T14:19:00.654125+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
     {
@@ -8,7 +8,7 @@
       "type": "콘텐츠·IP",
       "category": "콘텐츠·IP",
       "title": "WEBTOON Officially Targets 138 Manga Piracy Sites in Major New Crackdown - Comic Book Resources",
-      "publishedAt": "2026-12-06",
+      "publishedAt": "2026-12-05",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rUkUyaXBHM1VDbWllTzF4WmZtYm56ejlxb0tjcURZbm9ZNWl4anRNOVFscThsUDl5NUI5ZGk4d3dRY1J6c1EtYkRUbVhPZllLeTJHMlVMaHFUd3NRanNjUnQ4U1E1ZW5EMkFUdmpB?oc=5",
       "source": "Comic Book Resources",
       "verificationStatus": "unverified",
@@ -87,20 +87,6 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-6aabecbe8b39a265",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "WEBTOON at UBS tech conference: ai, games and direct deals - Investing.com",
-      "publishedAt": "2026-12-01",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLUFaTFYzUHNkYkJlUkcycjM0cWpNNS1aOGQxMGRPMVF6dGZSNkg1SzJvRmlJOFYzWXJkZXZVaTJ1OHFMM19CMEd0WmVKOGotRjlEMV9NSENQVGFRVFJWR3F1QXpoODVremdvUXVQT05BZ2I2dXVrVHJSTDU0b2otYzJLM0VpcFk3MS12d3RlVy1wdkh2eVdSUFQ5aG04VGd1VC1jd3NUYzdtRWpYYzV2MGtB?oc=5",
-      "source": "Investing.com",
-      "verificationStatus": "unverified",
-      "titleKo": "UBS 기술 컨퍼런스의 웹툰: AI, 게임 및 직거래 - Investing.com",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
       "id": "rss-a00bfd4c5bb7b9df",
       "competitor": "webtoon",
       "type": "비즈니스·전략",
@@ -126,6 +112,20 @@
       "verificationStatus": "unverified",
       "titleKo": "모두가 읽어야 할 최고의 웹툰 시리즈 25개 - ScreenRant",
       "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-f2bfe99b98627066",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "Clink lands follow-on round to take Korean webtoon IP into Japan - Dealroom",
+      "publishedAt": "2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTWs0QUFHSWN3V3RFWnpUSDc3T0FTa1g3dDl4Y2trRW14TDAwUnpfa3gtb1JteTBnd21CWjZPdVRtU01LaGR5dWI2eW1MX2ZraGluMzBkMEk1WVViMkxmQjhlRWxzYlJtNlliRUFOdEhqLW05X0pGdmpmME1pYmZIdWdGQmtISzFONkVXeTdFMjl4NnJjNkNOb1NWZmxyZG8?oc=5",
+      "source": "Dealroom",
+      "verificationStatus": "unverified",
+      "titleKo": "Clink, 한국 웹툰 IP를 일본에 진출시키기 위한 후속 투자 유치 - Dealroom",
+      "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
