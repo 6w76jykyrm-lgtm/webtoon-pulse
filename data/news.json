@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-17T05:58:44.705396+00:00",
+  "updatedAt": "2026-12-18T05:29:42.279137+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
+    {
+      "id": "rss-891cb78cba6d6a74",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "Marvel Unlimited shuts down as WEBTOON launches a replacement app - Online Tech Tips",
+      "publishedAt": "2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV1NWbUZRaGp6ZmtVRFFndC1lN0U3U2kzbENlSmh6TGJzNmZNbDU5eHZvbzBGZTJkOXlhdmNHSExPc0pwdkFwWURRcFRYWnJGV3gtcGVselhkaGhaSExyZkQwVmo4TnVEZWdvM2R0T0s5VjRDZ0RyRzJmV0dOTHNkMWhkOG9NMzVzcUZVaw?oc=5",
+      "source": "Online Tech Tips",
+      "verificationStatus": "unverified",
+      "titleKo": "WEBTOON이 대체 앱을 출시함에 따라 Marvel Unlimited가 종료됩니다 - 온라인 기술 팁",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
     {
       "id": "rss-1a4eb1b850d80dfc",
       "competitor": "webtoon",
@@ -101,6 +115,20 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
+      "id": "rss-5b531df1899848c5",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "WEBTOON CANVAS is Bringing Comics from Around the World to Global Readers - The Outerhaven",
+      "publishedAt": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNXy1aLURoRG9FZlhiWXZwRW1tWi1TN3FxclZaM3BYRElOd19BdDg5THdDdkRFejFhX1A0ZFJrbW5rVFotTDc2N0s1S2thSllIaDNHbUtBSEdOU0lnckhpV2NGZWNYV0hrQnZmaGFTcVYzb2JyUnFZeXR3QVNSdXJQZE1aOWc5OU9ab3hqLWx4NS1aWXlQUlFLYWQxOHlSbHByeFpXb3Bjbw?oc=5",
+      "source": "The Outerhaven",
+      "verificationStatus": "unverified",
+      "titleKo": "WEBTOON CANVAS는 전 세계의 만화를 전 세계 독자에게 제공합니다 - The Outerhaven",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
       "id": "rss-a4b055d1fe7fee70",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -181,34 +209,6 @@
       "source": "Bam Smack Pow",
       "verificationStatus": "unverified",
       "titleKo": "Marvel은 흥미로운 새 앱을 위해 WebToon과 파트너십을 맺었습니다 - Bam Smack Pow",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-b2c12252b2d4aceb",
-      "competitor": "webtoon",
-      "type": "비즈니스·전략",
-      "category": "비즈니스·전략",
-      "title": "Marvel and WEBTOON replace Marvel Unlimited with the launch of new digital comics subscription app - Comics Beat",
-      "publishedAt": "2026-11-17",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQbi1vVHoxUmd3bHJlR0RCNDUzWnZUaGtpMGVzWnNlYmJkeXpkM1QwSDV3aWJpWnM1T2Q4WGdpQlF4WVFoc0w2aC0tR0JQNTlGdHFPcXFVeXFhNHp5XzRWMGR4aVNMZTlnMWtrVzRCaV9aX2dweEF1TVhyeC1jcjc3QWJ4RHRJWlFOVWZiUVdWTHFoNzhCZ0xpR3VVLVdBSllkQmJPSEhQTmRKTHhHZ1JJZFZzaHlJa2xLUWF5eTlCZ3pXVjVD?oc=5",
-      "source": "Comics Beat",
-      "verificationStatus": "unverified",
-      "titleKo": "마블과 웹툰, 새로운 디지털 만화 구독 앱 출시로 마블 언리미티드 대체 - Comics Beat",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-b97c5575a691e937",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Naver Webtoon Launches Marvel Comics App With 35,000 Titles - Seoul Economic Daily",
-      "publishedAt": "2026-11-17",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdjdBQlBwWkU3U2g3R0FJazRNVzJnLWFiM2MzbkJyUkZpLVFIaE1PMzg4cndvOU5WN3hJTjQwY18yTDB0MEx4SldPSlRMOXF1OEN5TWo2LUU3bk5kYnZLbG5zYU1seGtwSFMwNzVMamJ2YVNpcGVJRFAyVVhkZGk3Y3FFZGpaV0JqUHhyNmZEME5YU1RDRWptMlNrZERyaFRCLXpv?oc=5",
-      "source": "Seoul Economic Daily",
-      "verificationStatus": "unverified",
-      "titleKo": "네이버웹툰, 마블 코믹스 앱 3만5000종 출시 - 서울경제",
       "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     }
