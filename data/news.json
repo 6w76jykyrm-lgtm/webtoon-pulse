@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-18T05:29:42.279137+00:00",
+  "updatedAt": "2026-12-19T05:20:45.021024+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
+    {
+      "id": "rss-e2cd227fbec0be51",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "Review: ‘Writers Legacy,’ a webtoon that fails writers’ legacies - HS Insider",
+      "publishedAt": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNenFlYUtIRGhzRi1BY3g1XzdBTUlUMEtJLVE4V1BEUGtVdVQxczJVa0NQRkFpUFNDX21BYk5yUDlnbDRrdjk5eFZXckVadk5UUkI0cU92VlVtZzhwRDI2bXY4QkZRdUZYYUZsREMxS2xBVWMxTXhqQ0Zsb1BnaXIyU2VxVER0VGQtWVRnLWpwcGlOVzFfWUdIbC05WWxQRU9rbjhOa0d6WFMwd1oyTl9IU29ZYTc?oc=5",
+      "source": "HS Insider",
+      "verificationStatus": "unverified",
+      "titleKo": "리뷰: 작가의 유산을 무너뜨린 웹툰 '작가의 유산' - HS Insider",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
     {
       "id": "rss-891cb78cba6d6a74",
       "competitor": "webtoon",
@@ -185,30 +199,16 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-8125682bdc164337",
-      "competitor": "webtoon",
-      "type": "콘텐츠·IP",
-      "category": "콘텐츠·IP",
-      "title": "Marvel Comics' New WEBTOON App Checks Every Box for Readers - Comic Book Resources",
-      "publishedAt": "2026-11-18",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTzZTdmgtSTFfckZlWUZNVVRYQVZFNnRGNF94LW1xNjN0QllaX19rT1VIaEdzclZGNG1LLUwwUWdhSUhzQXltbENVY185bGUtV1JvdDRVMFYwWk5mYnFxb0JBeWtVak9NVWZobXF6c0Z4UW5hQWlhMXdESGxDQk84T3k2eFBQZlZfbGppdA?oc=5",
-      "source": "Comic Book Resources",
-      "verificationStatus": "unverified",
-      "titleKo": "Marvel Comics의 새로운 웹툰 앱, 독자들의 모든 요구 사항을 충족 - Comic Book Resources",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-91e912535e1a234c",
+      "id": "rss-cec2c028634a1071",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
       "category": "기타 업계 뉴스",
-      "title": "Marvel partners with WebToon for exciting new app - Bam Smack Pow",
-      "publishedAt": "2026-11-18",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1HcXpoR3NuNlpBRnJkUHVQT1NEUzNET1VOeWFqb2JNTEdEWlRyRlhNTHlMUzRUdlVJT2xDRnBJN1NFSFd6SkRuNktzekljZlVxQlVJWUJiMldEMWxfaWFZalFJaHJfa1JmWTY0U1RxVTRaUQ?oc=5",
-      "source": "Bam Smack Pow",
+      "title": "'The Remarried Empress' shows IP synergy as Disney+ hit lifts webtoon views - The Korea Times",
+      "publishedAt": "2026-11-23",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZUxwSlVCZHlsU3ZtaW5jWXBFbS1RLXVxcl9TSjBNNzZOTEVEOWJ0bkU3eVQ0R2xldFNBcUJ3Uzl5Y1BwN1paSC1LWm9zTmNGVUZyOHF0dkw3SzN5NFVwWTMtckp4V2FnSUtYem1qWVdnYjdLZkx5NkxzM251eDI1RUh5SWkzZllHVEF6YklLbFlYNEFJZ1JPSTh0X2JjYjVoeGZKeFlXclJPWEpCYm1PejVOdmVIMXBaeF8wZmJvOGlhV0Nwb0VvcU1KZHpHVUFDN1M40gHYAUFVX3lxTE9iMzFMVGRBdGFPV0dGaW10aEYyRWVXdi1Qc1pMMnlWWmFfV2VoWkR0XzBmb2twbkpJR29pZUZPRk9xanNpa3dBYXBBUEVHcWVnMTU1WGVWakNNcWJQQjdaNVI2MTFhLUhLdmIxV0lBS2piT09GTUl6d2R2dnVrbXhGMF9xanNTZDdGVXVGY0JkXy14LWdVM3d0OURLMG9Bc0kxOEYyT3VBU2FDSk1yTl9QNDd4TzlFZWMtMVhreUd1NHdBRFJJTVRVc2IzS09uMzRvZE5hUGlKMA?oc=5",
+      "source": "The Korea Times",
       "verificationStatus": "unverified",
-      "titleKo": "Marvel은 흥미로운 새 앱을 위해 WebToon과 파트너십을 맺었습니다 - Bam Smack Pow",
+      "titleKo": "'재혼황후', 디즈니+ 히트작으로 웹툰 조회수 상승에 IP 시너지 과시 - 코리아타임스",
       "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     }
