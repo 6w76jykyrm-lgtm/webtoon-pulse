@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:20:45.021024+00:00",
+  "updatedAt": "2026-12-20T05:10:18.606329+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
     {
@@ -13,6 +13,20 @@
       "source": "HS Insider",
       "verificationStatus": "unverified",
       "titleKo": "리뷰: 작가의 유산을 무너뜨린 웹툰 '작가의 유산' - HS Insider",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-363d90a700f460b4",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "WEBTOON at raymond james tmt and consumer conference: growth push - Investing.com",
+      "publishedAt": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmluMEdZSEdESmhNTUJuQkc2VENEZGtSVi1HWlRtX3JpSjhaNHU3Y0cwYWZISk9MeEJrVEpXemE4aktTTFNtSzRUcThoWGk3T2tlMlA3N0NHODJ2Vk5RVUhjUG41dkloS2JHM1dGelpFbTFXZFluZ0pSeWRXZHpfT1o1eHNQM0VxWElSWXNCd0xjLTljcEZxalpRVEgtUlBGaGlYN3c2UFViNHp4NHNrM3VCeHJSS1UycDNRMw?oc=5",
+      "source": "Investing.com",
+      "verificationStatus": "unverified",
+      "titleKo": "레이먼드 제임스 TMT 및 소비자 컨퍼런스의 웹툰: 성장 추진 - Investing.com",
       "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
@@ -196,20 +210,6 @@
       "verificationStatus": "unverified",
       "titleKo": "WEBTOON, 마블 코믹스 독자들에게 좋아하는 작품을 영원히 소장할 수 있는 기회 공식 제공 - Comic Book Resources",
       "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-cec2c028634a1071",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "'The Remarried Empress' shows IP synergy as Disney+ hit lifts webtoon views - The Korea Times",
-      "publishedAt": "2026-11-23",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZUxwSlVCZHlsU3ZtaW5jWXBFbS1RLXVxcl9TSjBNNzZOTEVEOWJ0bkU3eVQ0R2xldFNBcUJ3Uzl5Y1BwN1paSC1LWm9zTmNGVUZyOHF0dkw3SzN5NFVwWTMtckp4V2FnSUtYem1qWVdnYjdLZkx5NkxzM251eDI1RUh5SWkzZllHVEF6YklLbFlYNEFJZ1JPSTh0X2JjYjVoeGZKeFlXclJPWEpCYm1PejVOdmVIMXBaeF8wZmJvOGlhV0Nwb0VvcU1KZHpHVUFDN1M40gHYAUFVX3lxTE9iMzFMVGRBdGFPV0dGaW10aEYyRWVXdi1Qc1pMMnlWWmFfV2VoWkR0XzBmb2twbkpJR29pZUZPRk9xanNpa3dBYXBBUEVHcWVnMTU1WGVWakNNcWJQQjdaNVI2MTFhLUhLdmIxV0lBS2piT09GTUl6d2R2dnVrbXhGMF9xanNTZDdGVXVGY0JkXy14LWdVM3d0OURLMG9Bc0kxOEYyT3VBU2FDSk1yTl9QNDd4TzlFZWMtMVhreUd1NHdBRFJJTVRVc2IzS09uMzRvZE5hUGlKMA?oc=5",
-      "source": "The Korea Times",
-      "verificationStatus": "unverified",
-      "titleKo": "'재혼황후', 디즈니+ 히트작으로 웹툰 조회수 상승에 IP 시너지 과시 - 코리아타임스",
-      "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     }
   ]
