@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-21T05:47:44.059428+00:00",
+  "updatedAt": "2026-12-22T06:47:57.525860+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
+    {
+      "id": "rss-bc2ffca11192fa95",
+      "competitor": "webtoon",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "WEBTOON’s adaptation revenue fell 27.5%. Licensing fees went up. - K-EnterTech Hub",
+      "publishedAt": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93b3Nvd0ljenhVa3M4UlF0bkNlcTZuM01qY3g3UUl4dE9PeG1PVDZONUppZTRFQ3V6aTMxNHRHWkRfT1BzNUNBWWs0eDdaZ09nWlN0M2hwUW5ybUJodDNZVWNlNUhNQzljS0FSRW5HYTc?oc=5",
+      "source": "K-EnterTech Hub",
+      "verificationStatus": "unverified",
+      "titleKo": "웹툰의 개작 수익은 27.5% 감소했다. 라이센스 비용이 올랐습니다. - K-EnterTech 허브",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
     {
       "id": "rss-e2cd227fbec0be51",
       "competitor": "webtoon",
@@ -31,6 +45,20 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
+      "id": "rss-939192ba4e54572b",
+      "competitor": "webtoon",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "WEBTOON Expands CANVAS Translation Beta to 7 Regions - Anime News Network",
+      "publishedAt": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOT21CNnladzdZdDg4QUJQS3dOS25PTm9wOWdDMk51a3J6R2lVSkRUN0ZSa3RwUWlySzFOYkMtRkU4cE1YaVhfaEx3cWpmTVRsc3ZRZ1czbVVjZk1rLXBVNTZFNzdyMExKaEgyZEZqWmRIckJDc042NHgzZTZ3clhGX0JVY21PNlR1S1QtSnd2ellnTHdvT2hFaHJHOVcyMW9Zamx6d2xWRUdXX0tXclE?oc=5",
+      "source": "Anime News Network",
+      "verificationStatus": "unverified",
+      "titleKo": "WEBTOON, CANVAS 번역 베타를 7개 지역으로 확대 - Anime News Network",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
       "id": "rss-891cb78cba6d6a74",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -41,20 +69,6 @@
       "source": "Online Tech Tips",
       "verificationStatus": "unverified",
       "titleKo": "WEBTOON이 대체 앱을 출시함에 따라 Marvel Unlimited가 종료됩니다 - 온라인 기술 팁",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-1a4eb1b850d80dfc",
-      "competitor": "webtoon",
-      "type": "콘텐츠·IP",
-      "category": "콘텐츠·IP",
-      "title": "WEBTOON Officially Targets 138 Manga Piracy Sites in Major New Crackdown - Comic Book Resources",
-      "publishedAt": "2026-12-05",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rUkUyaXBHM1VDbWllTzF4WmZtYm56ejlxb0tjcURZbm9ZNWl4anRNOVFscThsUDl5NUI5ZGk4d3dRY1J6c1EtYkRUbVhPZllLeTJHMlVMaHFUd3NRanNjUnQ4U1E1ZW5EMkFUdmpB?oc=5",
-      "source": "Comic Book Resources",
-      "verificationStatus": "unverified",
-      "titleKo": "WEBTOON, 공식적으로 새로운 대대적인 단속을 통해 138개 만화 불법 복제 사이트를 표적으로 삼았습니다.",
       "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
@@ -140,20 +154,6 @@
       "verificationStatus": "unverified",
       "titleKo": "월드 웹툰 페스티벌, 인기 디지털 만화를 스크린 밖으로 - 코리아타임스",
       "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-5b531df1899848c5",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "WEBTOON CANVAS is Bringing Comics from Around the World to Global Readers - The Outerhaven",
-      "publishedAt": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNXy1aLURoRG9FZlhiWXZwRW1tWi1TN3FxclZaM3BYRElOd19BdDg5THdDdkRFejFhX1A0ZFJrbW5rVFotTDc2N0s1S2thSllIaDNHbUtBSEdOU0lnckhpV2NGZWNYV0hrQnZmaGFTcVYzb2JyUnFZeXR3QVNSdXJQZE1aOWc5OU9ab3hqLWx4NS1aWXlQUlFLYWQxOHlSbHByeFpXb3Bjbw?oc=5",
-      "source": "The Outerhaven",
-      "verificationStatus": "unverified",
-      "titleKo": "WEBTOON CANVAS는 전 세계의 만화를 전 세계 독자에게 제공합니다 - The Outerhaven",
-      "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
