@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-22T06:47:57.525860+00:00",
+  "updatedAt": "2026-12-23T06:08:02.930491+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
+    {
+      "id": "rss-9b95a07efb6f62c4",
+      "competitor": "webtoon",
+      "type": "비즈니스·전략",
+      "category": "비즈니스·전략",
+      "title": "Kakao to consolidate webtoon business under Japan unit - KED Global",
+      "publishedAt": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rNUpXZnl2N3BzVFc4WEthZ2k1NTVWN0tWRVhYTFlxRDVsTHdKSnBweTVMYXQwZGxOMDF0ZEM0WUZXYWxFUmw3VVk4VFBlUWJmN1BxcWI0bG5HVl90WGQxYlgycFBFT2lTQVNQOE5YTWltUQ?oc=5",
+      "source": "KED Global",
+      "verificationStatus": "unverified",
+      "titleKo": "카카오, 일본 법인 산하에 웹툰 사업 통합 - KED Global",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-c12ccb1c3baedac3",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "Kakao Entertainment to Sell Webtoon, Web Novel Unit to Japan's Piccoma for approximately $232 Million, Bets Everything on Music and Media - BigGo Finance",
+      "publishedAt": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81VVV4ZW5yVnhMSklkZTYwbk9uOWdGQ3g0MWNlbXloVlhPLW1EY25hTFJuX3Ywb29yR1dtLVJaVkQxaTdOVnh0N0ZLSHBiRTNCT1dpTG1NWjRKYWlJdVc1My02YXJOYTlfcjBib0VCNUZrbldGVHc?oc=5",
+      "source": "BigGo Finance",
+      "verificationStatus": "unverified",
+      "titleKo": "카카오엔터테인먼트, 웹툰·웹소설 사업부문을 일본 Piccoma에 약 2억 3,200만 달러에 매각, 음악 및 미디어 사업에 모든 역량 집중 - BigGo Finance",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-f2fb46b153e13e09",
+      "competitor": "webtoon",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "Nano Machine Webtoon Wins Comics Category's President's Award at 2026 Korea Content Awards - Anime News Network",
+      "publishedAt": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYzFmVlBXNzh1NXZodzJ1bTVvM1VZdFdMa05pYU5xenZsY1RtQV9faG9OLWcyZnNkNGhWRE5aRU1DN0lIQWxLTVJTM2pDSFQzSy1BRmVsZmVtajdtUjdqSEZOX3liUnRqcDhUVnFZUXFEZEE5dDg4RXNjQlV3NFhZWVNfT1JObE9hd0drV0o0aVlaZExEdEpyZ1RQUEFLa0pVZjVKWGEzbGRtaG1rZWJOV0psUlNYZWVRU1FQMklZYlZiRXN0c1FIZkR2dTBSay1CY3pOcWt3YUhBUXc?oc=5",
+      "source": "Anime News Network",
+      "verificationStatus": "unverified",
+      "titleKo": "웹툰 '나노머신'이 2026년 대한민국 콘텐츠 대상 만화 부문 대통령상 수상 - 애니메이션 뉴스 네트워크",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
     {
       "id": "rss-bc2ffca11192fa95",
       "competitor": "webtoon",
@@ -17,6 +59,20 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
+      "id": "rss-81d2e11d73ceee8e",
+      "competitor": "webtoon",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "Sales of Gifted Webtoon Increase 27-Fold Following Live-Action Adaptation's Debut - Anime News Network",
+      "publishedAt": "2026-12-21",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYlEtZk5zZ1g3dW5HNFV3WXhwczQ0d1VFYVJUNkRwZm9FaDBvOFh1bFctV1FlVF9UeFVOODZsbzRMSEZDdU81X0pwY2NVSmlvZGxySWo0VjVkN1pBWS14Zjg5WkI4WWVoOFJjbm91RWlNQmFJUklkMXJGaG9vOGVtN0k2cV95eFUxTWxkMDVwRmNDTHQ4U3hjakxJQU40TWdPNUxGZ3k3bW90ZEVZVkpJbTVQcVcydjJydlRmdWFVZ2VFbG1LR1ZfbXZFcDNUclB1Y1E?oc=5",
+      "source": "Anime News Network",
+      "verificationStatus": "unverified",
+      "titleKo": "실사판 영화 개봉 후 웹툰 '기프트' 판매량 27배 증가 - 애니메이션 뉴스 네트워크",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
       "id": "rss-e2cd227fbec0be51",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -27,20 +83,6 @@
       "source": "HS Insider",
       "verificationStatus": "unverified",
       "titleKo": "리뷰: 작가의 유산을 무너뜨린 웹툰 '작가의 유산' - HS Insider",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-363d90a700f460b4",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "WEBTOON at raymond james tmt and consumer conference: growth push - Investing.com",
-      "publishedAt": "2026-12-07",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUmluMEdZSEdESmhNTUJuQkc2VENEZGtSVi1HWlRtX3JpSjhaNHU3Y0cwYWZISk9MeEJrVEpXemE4aktTTFNtSzRUcThoWGk3T2tlMlA3N0NHODJ2Vk5RVUhjUG41dkloS2JHM1dGelpFbTFXZFluZ0pSeWRXZHpfT1o1eHNQM0VxWElSWXNCd0xjLTljcEZxalpRVEgtUlBGaGlYN3c2UFViNHp4NHNrM3VCeHJSS1UycDNRMw?oc=5",
-      "source": "Investing.com",
-      "verificationStatus": "unverified",
-      "titleKo": "레이먼드 제임스 TMT 및 소비자 컨퍼런스의 웹툰: 성장 추진 - Investing.com",
       "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
@@ -129,20 +171,6 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-e3e61777f2c5fcb1",
-      "competitor": "webtoon",
-      "type": "콘텐츠·IP",
-      "category": "콘텐츠·IP",
-      "title": "Webtoon-Based Live-Action Series Study Group Season 2 Set for 2027 Release - Anime News Network",
-      "publishedAt": "2026-12-03",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZGI0bzNERUxYVm42TkFfb0ZGYjQ0b0xfQjFRYW1BY0RJWVhINzdwUjNFWHBvZDlQTXRaZEswbkg0SENMdUwtTDdGY296WmNuVDRtVnFyVUE4cUsyR1dRSWt4MFVvNFJodmZtMjBSYjJWOWZfS0pCZGRSNXJOU3dRa3UxX2tKMzVNU0M4MmRiSzdpUDB1c0o5NWlUcFYwTzJ1X2lZejNEa0RSNDB4OFhWdUttX2VMQ0J0eWJoa1hZYmhUZnV0d1lmWFA2NA?oc=5",
-      "source": "Anime News Network",
-      "verificationStatus": "unverified",
-      "titleKo": "웹툰 기반 실사 시리즈 스터디 그룹 시즌 2 2027년 개봉 예정 - 애니메이션 뉴스 네트워크",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
       "id": "rss-3b867a85aaf97ec3",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -153,34 +181,6 @@
       "source": "The Korea Times",
       "verificationStatus": "unverified",
       "titleKo": "월드 웹툰 페스티벌, 인기 디지털 만화를 스크린 밖으로 - 코리아타임스",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-a4b055d1fe7fee70",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Q3 digital media & content platforms earnings: WEBTOON impresses - The Globe and Mail",
-      "publishedAt": "2026-11-29",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxObjlOb2c0cVJabG5RVGlka3RHelAwaUU5VlBmY1pyZVVMT2VhX0xCYjdRRnU4NVRGR3BkV1hSNzN4SFBzT1FXTFJ3M1NfYVBKeVExbERsRmVpVHlMclVkVzZfY1Z0bnBtU2JQS3lRN2x4THhENl9UVDFnMEJhRlAxWXBHaG5rcDNtLTlrSXZhTkNsQTgySmZ6MmFJQU0zQmFWX1FQcHBSeTliWDJtM01QNDBkZnJ0WXk0aDBVR3RSNVJ4dk5OXzBKNFcyTGVjdWJoRTVjVENJMkVTeWNIMlE0?oc=5",
-      "source": "The Globe and Mail",
-      "verificationStatus": "unverified",
-      "titleKo": "3분기 디지털 미디어 및 콘텐츠 플랫폼 실적: WEBTOON이 인상적 - The Globe and Mail",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-f2bfe99b98627066",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Clink lands follow-on round to take Korean webtoon IP into Japan - Dealroom",
-      "publishedAt": "2026-11-28",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTWs0QUFHSWN3V3RFWnpUSDc3T0FTa1g3dDl4Y2trRW14TDAwUnpfa3gtb1JteTBnd21CWjZPdVRtU01LaGR5dWI2eW1MX2ZraGluMzBkMEk1WVViMkxmQjhlRWxzYlJtNlliRUFOdEhqLW05X0pGdmpmME1pYmZIdWdGQmtISzFONkVXeTdFMjl4NnJjNkNOb1NWZmxyZG8?oc=5",
-      "source": "Dealroom",
-      "verificationStatus": "unverified",
-      "titleKo": "Clink, 한국 웹툰 IP를 일본에 진출시키기 위한 후속 투자 유치 - Dealroom",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
