@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-23T06:08:02.930491+00:00",
+  "updatedAt": "2026-12-24T06:14:57.458555+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
+    {
+      "id": "rss-8a37cd4077a37343",
+      "competitor": "webtoon",
+      "type": "비즈니스·전략",
+      "category": "비즈니스·전략",
+      "title": "Kakao to spin off its webtoon business and sell it to Piccoma - Comics Beat",
+      "publishedAt": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcHdsekhCbzdfUV9Ud1ZiRWFoa1BneDZyVnJjbnVrcUcwejZCSHlVRFlVYlJOLWJ2c19pSktDeEVPY3lxbEZOYkVTQW1Gd1hCNnNLNHNucGdSMUVDOUR3THFmcTFfZDViaGcwUnMwX0RETUtxdmpMWngzTS1Da3RXeFg2R1dyaS1lekNDMG5lM0lxV0E?oc=5",
+      "source": "Comics Beat",
+      "verificationStatus": "unverified",
+      "titleKo": "Kakao to spin off its webtoon business and sell it to Piccoma - Comics Beat",
+      "translationStatus": "unavailable",
+      "summary": "한국어 번역을 가져오지 못했습니다. RSS 제목 기준 자동 분류이며 기사 본문과 관련성은 검증되지 않았습니다."
+    },
     {
       "id": "rss-9b95a07efb6f62c4",
       "competitor": "webtoon",
@@ -115,18 +129,18 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-d898278560161147",
+      "id": "rss-fe4f5ec2bb846031",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
       "category": "기타 업계 뉴스",
-      "title": "WEBTOON Entertainment Inc. Announces Summary Notice of Pendency and Proposed Settlement of Stockholder Derivative Actions - Yahoo Finance",
-      "publishedAt": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVDE2c3JhQ2RqUEd3Tk9qUzVqYnNfSU1IZ00zZzh5Xy10M2UwMHU5TFAxUHhlVU10U21wNE94WHg5b1M1RWRCRlh5ZFFlaGlnVXNxSnRXaTdpYnQ5S2RKSmdScmpCS0ZncHhCV2ZieWozVk1qZWVaRjdYQmI4Q1JZTjJyeGZkbW5oYjV2b2IzelJ1UVJ3S2hYMW0xTVVXM2I5XzUxTTdEZ1BhNGh4?oc=5",
-      "source": "Yahoo Finance",
+      "title": "Marvel Unlimited shuts down on Dec. 28 as Webtoon’s Marvel Comics app takes over - eGamers.io",
+      "publishedAt": "2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdzUtZWZzYmRkSUFQakx6aHhyRm85M1lJcU1jZHZiVE84clU2NkRMa0dGWm1ESU1LdVdlTWk4RC1FMHNrNGJ4b3VYN2V0d05RUlF5akc5b1JqRFg4WG1nT0p4ZXJicUZpNldheUhrUVJvQWxuUEd4Qm9NSWY0aHExdXpKLWREeTR6dzdYNk5vZURzOGJmXzNjMVl6VzEtdHc?oc=5",
+      "source": "eGamers.io",
       "verificationStatus": "unverified",
-      "titleKo": "WEBTOON Entertainment Inc., 주주 파생 소송의 계류 및 제안된 합의에 대한 요약 공고 발표 - Yahoo Finance",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+      "titleKo": "Marvel Unlimited shuts down on Dec. 28 as Webtoon’s Marvel Comics app takes over - eGamers.io",
+      "translationStatus": "unavailable",
+      "summary": "한국어 번역을 가져오지 못했습니다. RSS 제목 기준 자동 분류이며 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
       "id": "rss-7916d106da0c0c2d",
@@ -143,31 +157,17 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-9c90462e82d5ad6f",
-      "competitor": "webtoon",
-      "type": "콘텐츠·IP",
-      "category": "콘텐츠·IP",
-      "title": "Webtoon-Based Live-Action Series Nameless Lantern to Debut in 2027 - Anime News Network",
-      "publishedAt": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdGlnSEp3UFpMNXV6VDBQYzJNVzlNdVlXam5JbUJsR0FrVVd3SnI4RjRNdUtvcXBla0EyQnIzcGVCazJ2YWJsQmZLZVB4T3B2NVVTTE1wWjBGcmhkU2lrUDNDOWFIVHFhZ1B5YzI4OGZQSXdnV3hmbWI3TnB1aDhlM1ZBUXV4UVJ3MHgxcmZXMmJkb0dpVDdmU19iNjZlc2Ntc3RSSVpMT1Q4VUN3enRLcEtURGd4dWZlODFnQmxvZ2M?oc=5",
-      "source": "Anime News Network",
-      "verificationStatus": "unverified",
-      "titleKo": "웹툰을 원작으로 한 실사 시리즈 '무명등'이 2027년에 첫선을 보일 예정 - 애니메이션 뉴스 네트워크",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-24154195825199d4",
+      "id": "rss-d898278560161147",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
       "category": "기타 업계 뉴스",
-      "title": "'Omniscient Reader' wins grand prize at 2026 World Webtoon Awards - The Korea Times",
+      "title": "WEBTOON Entertainment Inc. Announces Summary Notice of Pendency and Proposed Settlement of Stockholder Derivative Actions - Yahoo Finance",
       "publishedAt": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVHBiUkdseFhsYXFlM2xsMzNDcTdzc1IwQlBqSzhVeFk3WnRlN1JHOEYza0JlOFNIVkZIMGNEc2ZEM1FSVDhBdjZURlNkSTNsU2pVSkNmZjd5WC1fNzVZbVhjV3J0V2xrcVV0SUZCMElja0wzZExXX2JDd0F4QXI2a0R2dmxGV1hiVlp1Y0pMSTJabDB3MGZoYVdBZmNMYk5wZ1hqLUNiTlE5U2t3clV2R2F1RWpLS1A1QWVLRC1BZ9IBxAFBVV95cUxPVUZzWHBYeC00bjQtZzhYZkdPN2FndWJobU0zRGJTN0tBLXdqaUJ5NlNWd2ZLNXRMX0tGSHdsMkFHRkdJS0dFMkNNTW1Qby05RlhWRDVKOVRKOXNGaW8tRVFHTnRXODF2WndYMnRZWmlwVEgzOFhQVS1VRnpIdlAtamdtZHNZNmpzZUNtb3VNNU5ZTEp2S2dzWU1hb3JTS3Q5QU1jS2pzZTQzemNlclNDMHVSVkR5MmRFZlUtd3dZLUhzWmNx?oc=5",
-      "source": "The Korea Times",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVDE2c3JhQ2RqUEd3Tk9qUzVqYnNfSU1IZ00zZzh5Xy10M2UwMHU5TFAxUHhlVU10U21wNE94WHg5b1M1RWRCRlh5ZFFlaGlnVXNxSnRXaTdpYnQ5S2RKSmdScmpCS0ZncHhCV2ZieWozVk1qZWVaRjdYQmI4Q1JZTjJyeGZkbW5oYjV2b2IzelJ1UVJ3S2hYMW0xTVVXM2I5XzUxTTdEZ1BhNGh4?oc=5",
+      "source": "Yahoo Finance",
       "verificationStatus": "unverified",
-      "titleKo": "'전지적 독자', 2026 월드웹툰대상 대상 수상 - 코리아타임스",
-      "translationStatus": "machine_google",
+      "titleKo": "WEBTOON Entertainment Inc., 주주 파생 소송의 계류 및 제안된 합의에 대한 요약 공고 발표 - Yahoo Finance",
+      "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
