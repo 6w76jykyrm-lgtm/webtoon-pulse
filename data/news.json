@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:12:54.696081+00:00",
+  "updatedAt": "2026-12-26T06:00:39.503254+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
     {
@@ -45,20 +45,6 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-f2fb46b153e13e09",
-      "competitor": "webtoon",
-      "type": "콘텐츠·IP",
-      "category": "콘텐츠·IP",
-      "title": "Nano Machine Webtoon Wins Comics Category's President's Award at 2026 Korea Content Awards - Anime News Network",
-      "publishedAt": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYzFmVlBXNzh1NXZodzJ1bTVvM1VZdFdMa05pYU5xenZsY1RtQV9faG9OLWcyZnNkNGhWRE5aRU1DN0lIQWxLTVJTM2pDSFQzSy1BRmVsZmVtajdtUjdqSEZOX3liUnRqcDhUVnFZUXFEZEE5dDg4RXNjQlV3NFhZWVNfT1JObE9hd0drV0o0aVlaZExEdEpyZ1RQUEFLa0pVZjVKWGEzbGRtaG1rZWJOV0psUlNYZWVRU1FQMklZYlZiRXN0c1FIZkR2dTBSay1CY3pOcWt3YUhBUXc?oc=5",
-      "source": "Anime News Network",
-      "verificationStatus": "unverified",
-      "titleKo": "웹툰 '나노머신'이 2026년 대한민국 콘텐츠 대상 만화 부문 대통령상 수상 - 애니메이션 뉴스 네트워크",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
       "id": "rss-bc2ffca11192fa95",
       "competitor": "webtoon",
       "type": "콘텐츠·IP",
@@ -70,6 +56,20 @@
       "verificationStatus": "unverified",
       "titleKo": "웹툰의 개작 수익은 27.5% 감소했다. 라이센스 비용이 올랐습니다. - K-EnterTech 허브",
       "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-f2fb46b153e13e09",
+      "competitor": "webtoon",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "Nano Machine Webtoon Wins Comics Category's President's Award at 2026 Korea Content Awards - Anime News Network",
+      "publishedAt": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYzFmVlBXNzh1NXZodzJ1bTVvM1VZdFdMa05pYU5xenZsY1RtQV9faG9OLWcyZnNkNGhWRE5aRU1DN0lIQWxLTVJTM2pDSFQzSy1BRmVsZmVtajdtUjdqSEZOX3liUnRqcDhUVnFZUXFEZEE5dDg4RXNjQlV3NFhZWVNfT1JObE9hd0drV0o0aVlaZExEdEpyZ1RQUEFLa0pVZjVKWGEzbGRtaG1rZWJOV0psUlNYZWVRU1FQMklZYlZiRXN0c1FIZkR2dTBSay1CY3pOcWt3YUhBUXc?oc=5",
+      "source": "Anime News Network",
+      "verificationStatus": "unverified",
+      "titleKo": "웹툰 '나노머신'이 2026년 대한민국 콘텐츠 대상 만화 부문 대통령상 수상 - 애니메이션 뉴스 네트워크",
+      "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
@@ -185,6 +185,20 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
+      "id": "rss-0e9ef18172d0eea6",
+      "competitor": "webtoon",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "Naver Webtoon's Cuts Make App Wins Google Play's Best App of the Year Award for 2026 in S. Korea - Anime News Network",
+      "publishedAt": "2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORlZEdXFSQXZaNkpnUEFqQnZrT1B5TmFRVDFIUU11V2RONHQ3U2dSaXMtdnRQVFptdVNNaHN1UThnUV80di0weWM1aXdKYmw3TEY4T3JsX29YcTR6RU1Cb3dSaTVyS2MyaVFEcWlrQm9oZ3A2MlNhOGlyU1JlTGNSb2NxZFlBdWRrZDBHNlFCSHRSaThkSHA3RzNpb3lKRXluUkVpd3R1T1ZQNzZhSlNtZklxNnJOQTN3MmRGTktrc3J3czZfaFdTNGpFWUFJa2h0a2hLUjhmVFFYSEpVTFBjR0N3?oc=5",
+      "source": "Anime News Network",
+      "verificationStatus": "unverified",
+      "titleKo": "Naver Webtoon's Cuts Make App Wins Google Play's Best App of the Year Award for 2026 in S. Korea - Anime News Network",
+      "translationStatus": "unavailable",
+      "summary": "한국어 번역을 가져오지 못했습니다. RSS 제목 기준 자동 분류이며 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
       "id": "rss-e92b244c93fa87c9",
       "competitor": "webtoon",
       "type": "콘텐츠·IP",
@@ -196,20 +210,6 @@
       "verificationStatus": "unverified",
       "titleKo": "모두가 읽어야 할 최고의 웹툰 시리즈 25개 - ScreenRant",
       "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-a90e6c59f26978df",
-      "competitor": "webtoon",
-      "type": "콘텐츠·IP",
-      "category": "콘텐츠·IP",
-      "title": "WEBTOON Officially Gives Marvel Comics Readers the Chance to Save Their Favorite Titles Forever - Comic Book Resources",
-      "publishedAt": "2026-11-25",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSU1TQThFNFBxRzBnRWlyS0JLbUN2Smk1bkVFNnRYa3Z0WTZ2TUhUWnZxUm8xRXZ2UnBMN2R4VW5IY281V0pKQTdXYjBoSFFrZHR3c2M2WlZQU1oxLXRid3U4dmg0WEdJUG1ubnB6UnRMTnQwWXZrRW5leE5RN1liekZPQnNjZURXRG1Gag?oc=5",
-      "source": "Comic Book Resources",
-      "verificationStatus": "unverified",
-      "titleKo": "WEBTOON, 마블 코믹스 독자들에게 좋아하는 작품을 영원히 소장할 수 있는 기회 공식 제공 - Comic Book Resources",
-      "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     }
   ]
