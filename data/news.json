@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T06:00:39.503254+00:00",
+  "updatedAt": "2026-12-27T05:52:42.293108+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
     {
@@ -87,20 +87,6 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-e2cd227fbec0be51",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Review: ‘Writers Legacy,’ a webtoon that fails writers’ legacies - HS Insider",
-      "publishedAt": "2026-12-18",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNenFlYUtIRGhzRi1BY3g1XzdBTUlUMEtJLVE4V1BEUGtVdVQxczJVa0NQRkFpUFNDX21BYk5yUDlnbDRrdjk5eFZXckVadk5UUkI0cU92VlVtZzhwRDI2bXY4QkZRdUZYYUZsREMxS2xBVWMxTXhqQ0Zsb1BnaXIyU2VxVER0VGQtWVRnLWpwcGlOVzFfWUdIbC05WWxQRU9rbjhOa0d6WFMwd1oyTl9IU29ZYTc?oc=5",
-      "source": "HS Insider",
-      "verificationStatus": "unverified",
-      "titleKo": "리뷰: 작가의 유산을 무너뜨린 웹툰 '작가의 유산' - HS Insider",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
       "id": "rss-939192ba4e54572b",
       "competitor": "webtoon",
       "type": "콘텐츠·IP",
@@ -171,6 +157,20 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
+      "id": "rss-e3e61777f2c5fcb1",
+      "competitor": "webtoon",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "Webtoon-Based Live-Action Series Study Group Season 2 Set for 2027 Release - Anime News Network",
+      "publishedAt": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZGI0bzNERUxYVm42TkFfb0ZGYjQ0b0xfQjFRYW1BY0RJWVhINzdwUjNFWHBvZDlQTXRaZEswbkg0SENMdUwtTDdGY296WmNuVDRtVnFyVUE4cUsyR1dRSWt4MFVvNFJodmZtMjBSYjJWOWZfS0pCZGRSNXJOU3dRa3UxX2tKMzVNU0M4MmRiSzdpUDB1c0o5NWlUcFYwTzJ1X2lZejNEa0RSNDB4OFhWdUttX2VMQ0J0eWJoa1hZYmhUZnV0d1lmWFA2NA?oc=5",
+      "source": "Anime News Network",
+      "verificationStatus": "unverified",
+      "titleKo": "웹툰 기반 실사 시리즈 스터디 그룹 시즌 2 2027년 개봉 예정 - 애니메이션 뉴스 네트워크",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
       "id": "rss-3b867a85aaf97ec3",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -194,9 +194,9 @@
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORlZEdXFSQXZaNkpnUEFqQnZrT1B5TmFRVDFIUU11V2RONHQ3U2dSaXMtdnRQVFptdVNNaHN1UThnUV80di0weWM1aXdKYmw3TEY4T3JsX29YcTR6RU1Cb3dSaTVyS2MyaVFEcWlrQm9oZ3A2MlNhOGlyU1JlTGNSb2NxZFlBdWRrZDBHNlFCSHRSaThkSHA3RzNpb3lKRXluUkVpd3R1T1ZQNzZhSlNtZklxNnJOQTN3MmRGTktrc3J3czZfaFdTNGpFWUFJa2h0a2hLUjhmVFFYSEpVTFBjR0N3?oc=5",
       "source": "Anime News Network",
       "verificationStatus": "unverified",
-      "titleKo": "Naver Webtoon's Cuts Make App Wins Google Play's Best App of the Year Award for 2026 in S. Korea - Anime News Network",
-      "translationStatus": "unavailable",
-      "summary": "한국어 번역을 가져오지 못했습니다. RSS 제목 기준 자동 분류이며 기사 본문과 관련성은 검증되지 않았습니다."
+      "titleKo": "네이버웹툰 컷스메이크앱, 구글 플레이 선정 2026년 대한민국 올해의 베스트 앱 수상 - 애니메이션 뉴스 네트워크",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
       "id": "rss-e92b244c93fa87c9",
