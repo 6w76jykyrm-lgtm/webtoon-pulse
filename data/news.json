@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-27T05:52:42.293108+00:00",
+  "updatedAt": "2026-12-28T06:46:57.531950+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
+    {
+      "id": "rss-c7d79abfd2418c15",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "S.Korea’s webtoon giants retreat as pandemic-era M&A boomerangs - KED Global",
+      "publishedAt": "2026-12-27",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBua0EyUXFOVkdFUUtJUGI4eXBmcXdoUE1PaVpRTTlLR0VqdU5RZUFUY1NnQW5mblRTY2FuOGg3VmJKVGwxMWdXQnJCVU9jYWROSm9EdzVSUUIyZGpBV3NpNXR0R3JOOGo2cHI4bDloM2FUM3RNa3AzalhFTXNPZWc?oc=5",
+      "source": "KED Global",
+      "verificationStatus": "unverified",
+      "titleKo": "한국 웹툰 강자들, 팬데믹 시대 M&A 부메랑으로 후퇴 - KED Global",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
     {
       "id": "rss-8a37cd4077a37343",
       "competitor": "webtoon",
@@ -14,20 +28,6 @@
       "verificationStatus": "unverified",
       "titleKo": "카카오, 웹툰 사업 분사해 픽코마에 매각 - Comics Beat",
       "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-9b95a07efb6f62c4",
-      "competitor": "webtoon",
-      "type": "비즈니스·전략",
-      "category": "비즈니스·전략",
-      "title": "Kakao to consolidate webtoon business under Japan unit - KED Global",
-      "publishedAt": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rNUpXZnl2N3BzVFc4WEthZ2k1NTVWN0tWRVhYTFlxRDVsTHdKSnBweTVMYXQwZGxOMDF0ZEM0WUZXYWxFUmw3VVk4VFBlUWJmN1BxcWI0bG5HVl90WGQxYlgycFBFT2lTQVNQOE5YTWltUQ?oc=5",
-      "source": "KED Global",
-      "verificationStatus": "unverified",
-      "titleKo": "카카오, 일본 법인 산하에 웹툰 사업 통합 - KED Global",
-      "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
@@ -45,17 +45,17 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-bc2ffca11192fa95",
+      "id": "rss-9b95a07efb6f62c4",
       "competitor": "webtoon",
-      "type": "콘텐츠·IP",
-      "category": "콘텐츠·IP",
-      "title": "WEBTOON’s adaptation revenue fell 27.5%. Licensing fees went up. - K-EnterTech Hub",
-      "publishedAt": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93b3Nvd0ljenhVa3M4UlF0bkNlcTZuM01qY3g3UUl4dE9PeG1PVDZONUppZTRFQ3V6aTMxNHRHWkRfT1BzNUNBWWs0eDdaZ09nWlN0M2hwUW5ybUJodDNZVWNlNUhNQzljS0FSRW5HYTc?oc=5",
-      "source": "K-EnterTech Hub",
+      "type": "비즈니스·전략",
+      "category": "비즈니스·전략",
+      "title": "Kakao to consolidate webtoon business under Japan unit - KED Global",
+      "publishedAt": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9rNUpXZnl2N3BzVFc4WEthZ2k1NTVWN0tWRVhYTFlxRDVsTHdKSnBweTVMYXQwZGxOMDF0ZEM0WUZXYWxFUmw3VVk4VFBlUWJmN1BxcWI0bG5HVl90WGQxYlgycFBFT2lTQVNQOE5YTWltUQ?oc=5",
+      "source": "KED Global",
       "verificationStatus": "unverified",
-      "titleKo": "웹툰의 개작 수익은 27.5% 감소했다. 라이센스 비용이 올랐습니다. - K-EnterTech 허브",
-      "translationStatus": "machine_google",
+      "titleKo": "카카오, 일본 법인 산하에 웹툰 사업 통합 - KED Global",
+      "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
@@ -157,16 +157,16 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-e3e61777f2c5fcb1",
+      "id": "rss-9c90462e82d5ad6f",
       "competitor": "webtoon",
       "type": "콘텐츠·IP",
       "category": "콘텐츠·IP",
-      "title": "Webtoon-Based Live-Action Series Study Group Season 2 Set for 2027 Release - Anime News Network",
-      "publishedAt": "2026-12-03",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZGI0bzNERUxYVm42TkFfb0ZGYjQ0b0xfQjFRYW1BY0RJWVhINzdwUjNFWHBvZDlQTXRaZEswbkg0SENMdUwtTDdGY296WmNuVDRtVnFyVUE4cUsyR1dRSWt4MFVvNFJodmZtMjBSYjJWOWZfS0pCZGRSNXJOU3dRa3UxX2tKMzVNU0M4MmRiSzdpUDB1c0o5NWlUcFYwTzJ1X2lZejNEa0RSNDB4OFhWdUttX2VMQ0J0eWJoa1hZYmhUZnV0d1lmWFA2NA?oc=5",
+      "title": "Webtoon-Based Live-Action Series Nameless Lantern to Debut in 2027 - Anime News Network",
+      "publishedAt": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdGlnSEp3UFpMNXV6VDBQYzJNVzlNdVlXam5JbUJsR0FrVVd3SnI4RjRNdUtvcXBla0EyQnIzcGVCazJ2YWJsQmZLZVB4T3B2NVVTTE1wWjBGcmhkU2lrUDNDOWFIVHFhZ1B5YzI4OGZQSXdnV3hmbWI3TnB1aDhlM1ZBUXV4UVJ3MHgxcmZXMmJkb0dpVDdmU19iNjZlc2Ntc3RSSVpMT1Q4VUN3enRLcEtURGd4dWZlODFnQmxvZ2M?oc=5",
       "source": "Anime News Network",
       "verificationStatus": "unverified",
-      "titleKo": "웹툰 기반 실사 시리즈 스터디 그룹 시즌 2 2027년 개봉 예정 - 애니메이션 뉴스 네트워크",
+      "titleKo": "웹툰 기반 실사 시리즈 '무명의 랜턴' 2027년 데뷔 - 애니메이션 뉴스 네트워크",
       "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
