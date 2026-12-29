@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T06:46:57.531950+00:00",
+  "updatedAt": "2026-12-29T07:16:07.150052+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
     {
@@ -129,6 +129,20 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
+      "id": "rss-1a4eb1b850d80dfc",
+      "competitor": "webtoon",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "WEBTOON Officially Targets 138 Manga Piracy Sites in Major New Crackdown - Comic Book Resources",
+      "publishedAt": "2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1rUkUyaXBHM1VDbWllTzF4WmZtYm56ejlxb0tjcURZbm9ZNWl4anRNOVFscThsUDl5NUI5ZGk4d3dRY1J6c1EtYkRUbVhPZllLeTJHMlVMaHFUd3NRanNjUnQ4U1E1ZW5EMkFUdmpB?oc=5",
+      "source": "Comic Book Resources",
+      "verificationStatus": "unverified",
+      "titleKo": "WEBTOON, 공식적으로 새로운 대대적인 단속을 통해 138개 만화 불법 복제 사이트를 표적으로 삼았습니다.",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
       "id": "rss-d898278560161147",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -139,20 +153,6 @@
       "source": "Yahoo Finance",
       "verificationStatus": "unverified",
       "titleKo": "WEBTOON Entertainment Inc., 주주 파생 소송의 계류 및 제안된 합의에 대한 요약 공고 발표 - Yahoo Finance",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-7916d106da0c0c2d",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "WEBTOON Entertainment Settlement Proposal Includes Governance Reforms - TradingView",
-      "publishedAt": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONThqM0dZN21tWVU4TlRRT2oyVGZxeWtfelpFTU0zQ0sxcDJXYU9DM0M3WjU0STlZOV85M1VGZHd0bm4xX05qdTF4eERuVFIzZTZCaVpIZXU0YTVILVVQLWZ3MDROS1NfTG51azFqNU1KX1lVVm1UUUd6M1lhakJJSmVEaHpRVXBUWk10UVRXbEJuNzlTN1NTQVdVTWd3NjNra1RKY2JPb0xRbG54NTY5ckNUc0JTUlBKY08tR1FGQWtndVpHVl9RVWdoQQ?oc=5",
-      "source": "TradingView",
-      "verificationStatus": "unverified",
-      "titleKo": "WEBTOON Entertainment 합의안에 거버넌스 개혁 포함 - TradingView",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
@@ -171,6 +171,34 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
+      "id": "rss-24154195825199d4",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "'Omniscient Reader' wins grand prize at 2026 World Webtoon Awards - The Korea Times",
+      "publishedAt": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVHBiUkdseFhsYXFlM2xsMzNDcTdzc1IwQlBqSzhVeFk3WnRlN1JHOEYza0JlOFNIVkZIMGNEc2ZEM1FSVDhBdjZURlNkSTNsU2pVSkNmZjd5WC1fNzVZbVhjV3J0V2xrcVV0SUZCMElja0wzZExXX2JDd0F4QXI2a0R2dmxGV1hiVlp1Y0pMSTJabDB3MGZoYVdBZmNMYk5wZ1hqLUNiTlE5U2t3clV2R2F1RWpLS1A1QWVLRC1BZ9IBxAFBVV95cUxPVUZzWHBYeC00bjQtZzhYZkdPN2FndWJobU0zRGJTN0tBLXdqaUJ5NlNWd2ZLNXRMX0tGSHdsMkFHRkdJS0dFMkNNTW1Qby05RlhWRDVKOVRKOXNGaW8tRVFHTnRXODF2WndYMnRZWmlwVEgzOFhQVS1VRnpIdlAtamdtZHNZNmpzZUNtb3VNNU5ZTEp2S2dzWU1hb3JTS3Q5QU1jS2pzZTQzemNlclNDMHVSVkR5MmRFZlUtd3dZLUhzWmNx?oc=5",
+      "source": "The Korea Times",
+      "verificationStatus": "unverified",
+      "titleKo": "'전지적 독자', 2026 월드웹툰대상 대상 수상 - 코리아타임스",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-e3e61777f2c5fcb1",
+      "competitor": "webtoon",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "Webtoon-Based Live-Action Series Study Group Season 2 Set for 2027 Release - Anime News Network",
+      "publishedAt": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZGI0bzNERUxYVm42TkFfb0ZGYjQ0b0xfQjFRYW1BY0RJWVhINzdwUjNFWHBvZDlQTXRaZEswbkg0SENMdUwtTDdGY296WmNuVDRtVnFyVUE4cUsyR1dRSWt4MFVvNFJodmZtMjBSYjJWOWZfS0pCZGRSNXJOU3dRa3UxX2tKMzVNU0M4MmRiSzdpUDB1c0o5NWlUcFYwTzJ1X2lZejNEa0RSNDB4OFhWdUttX2VMQ0J0eWJoa1hZYmhUZnV0d1lmWFA2NA?oc=5",
+      "source": "Anime News Network",
+      "verificationStatus": "unverified",
+      "titleKo": "웹툰 기반 실사 시리즈 스터디 그룹 시즌 2 2027년 개봉 예정 - 애니메이션 뉴스 네트워크",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
       "id": "rss-3b867a85aaf97ec3",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -182,34 +210,6 @@
       "verificationStatus": "unverified",
       "titleKo": "월드 웹툰 페스티벌, 인기 디지털 만화를 스크린 밖으로 - 코리아타임스",
       "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-0e9ef18172d0eea6",
-      "competitor": "webtoon",
-      "type": "콘텐츠·IP",
-      "category": "콘텐츠·IP",
-      "title": "Naver Webtoon's Cuts Make App Wins Google Play's Best App of the Year Award for 2026 in S. Korea - Anime News Network",
-      "publishedAt": "2026-11-28",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxORlZEdXFSQXZaNkpnUEFqQnZrT1B5TmFRVDFIUU11V2RONHQ3U2dSaXMtdnRQVFptdVNNaHN1UThnUV80di0weWM1aXdKYmw3TEY4T3JsX29YcTR6RU1Cb3dSaTVyS2MyaVFEcWlrQm9oZ3A2MlNhOGlyU1JlTGNSb2NxZFlBdWRrZDBHNlFCSHRSaThkSHA3RzNpb3lKRXluUkVpd3R1T1ZQNzZhSlNtZklxNnJOQTN3MmRGTktrc3J3czZfaFdTNGpFWUFJa2h0a2hLUjhmVFFYSEpVTFBjR0N3?oc=5",
-      "source": "Anime News Network",
-      "verificationStatus": "unverified",
-      "titleKo": "네이버웹툰 컷스메이크앱, 구글 플레이 선정 2026년 대한민국 올해의 베스트 앱 수상 - 애니메이션 뉴스 네트워크",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-e92b244c93fa87c9",
-      "competitor": "webtoon",
-      "type": "콘텐츠·IP",
-      "category": "콘텐츠·IP",
-      "title": "25 Best Webtoon Series Everyone Needs To Read - ScreenRant",
-      "publishedAt": "2026-11-28",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE05bDFJWFJISEpBUHhLQVlpS3JOYmFPX19sMUxNRFZYdjlpWlVkUDNWa0lvMzA5cWhJajFZRmVHQWtEcVRKQk1FNWJCeUJDSldnYi1OUEFR?oc=5",
-      "source": "ScreenRant",
-      "verificationStatus": "unverified",
-      "titleKo": "모두가 읽어야 할 최고의 웹툰 시리즈 25개 - ScreenRant",
-      "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     }
   ]
