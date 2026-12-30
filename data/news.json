@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T07:16:07.150052+00:00",
+  "updatedAt": "2026-12-30T06:38:49.781271+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
     {
@@ -157,20 +157,6 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-9c90462e82d5ad6f",
-      "competitor": "webtoon",
-      "type": "콘텐츠·IP",
-      "category": "콘텐츠·IP",
-      "title": "Webtoon-Based Live-Action Series Nameless Lantern to Debut in 2027 - Anime News Network",
-      "publishedAt": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdGlnSEp3UFpMNXV6VDBQYzJNVzlNdVlXam5JbUJsR0FrVVd3SnI4RjRNdUtvcXBla0EyQnIzcGVCazJ2YWJsQmZLZVB4T3B2NVVTTE1wWjBGcmhkU2lrUDNDOWFIVHFhZ1B5YzI4OGZQSXdnV3hmbWI3TnB1aDhlM1ZBUXV4UVJ3MHgxcmZXMmJkb0dpVDdmU19iNjZlc2Ntc3RSSVpMT1Q4VUN3enRLcEtURGd4dWZlODFnQmxvZ2M?oc=5",
-      "source": "Anime News Network",
-      "verificationStatus": "unverified",
-      "titleKo": "웹툰 기반 실사 시리즈 '무명의 랜턴' 2027년 데뷔 - 애니메이션 뉴스 네트워크",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
       "id": "rss-24154195825199d4",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -181,6 +167,20 @@
       "source": "The Korea Times",
       "verificationStatus": "unverified",
       "titleKo": "'전지적 독자', 2026 월드웹툰대상 대상 수상 - 코리아타임스",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-9c90462e82d5ad6f",
+      "competitor": "webtoon",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "Webtoon-Based Live-Action Series Nameless Lantern to Debut in 2027 - Anime News Network",
+      "publishedAt": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdGlnSEp3UFpMNXV6VDBQYzJNVzlNdVlXam5JbUJsR0FrVVd3SnI4RjRNdUtvcXBla0EyQnIzcGVCazJ2YWJsQmZLZVB4T3B2NVVTTE1wWjBGcmhkU2lrUDNDOWFIVHFhZ1B5YzI4OGZQSXdnV3hmbWI3TnB1aDhlM1ZBUXV4UVJ3MHgxcmZXMmJkb0dpVDdmU19iNjZlc2Ntc3RSSVpMT1Q4VUN3enRLcEtURGd4dWZlODFnQmxvZ2M?oc=5",
+      "source": "Anime News Network",
+      "verificationStatus": "unverified",
+      "titleKo": "웹툰 기반 실사 시리즈 '무명의 랜턴' 2027년 데뷔 - 애니메이션 뉴스 네트워크",
       "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
