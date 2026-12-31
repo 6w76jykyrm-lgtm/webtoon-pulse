@@ -1,7 +1,35 @@
 {
-  "updatedAt": "2026-12-30T06:38:49.781271+00:00",
+  "updatedAt": "2026-12-31T06:34:08.978969+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
+    {
+      "id": "rss-3b426958321672b2",
+      "competitor": "manta",
+      "type": "콘텐츠·IP",
+      "category": "콘텐츠·IP",
+      "title": "Three Thousand Nights - Manhwa/Webcomic - Manta - Howl.Link",
+      "publishedAt": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1JWVFkSUlhazZaQ0tBQWwwVFoydDF4QWdaYmxDdXJBYmtyRnhfYkhqNXRxNGtfYWtWenBR?oc=5",
+      "source": "Howl.Link",
+      "verificationStatus": "unverified",
+      "titleKo": "3000년의 밤 - 만화/웹툰 - 만타 - Howl.Link",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-6d1be96f7121f12d",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "Is WEBTOON Entertainment (WBTN) Cheap After Its 34% Fall? - Yahoo Finance",
+      "publishedAt": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdXBOUG5qTGVsaHh5WEVhT3RQRWlzWjRWeGpCOVVGS0xlX1dWQ3hOY3pEdmJiX015d3RWRnYxOEV6VFJZMVFMdVVKZHRYWXpUSU82OFZ2NWhaTTJ0TTFqV3NrOUhJaHFaNVJseFE3TE11SzU0TF9PanNaVGpkekhYMGpqOVhPX0tqcTJPdW9ibnVxbWNScmpGdFZBcnViUFhkcVE?oc=5",
+      "source": "Yahoo Finance",
+      "verificationStatus": "unverified",
+      "titleKo": "웹툰 엔터테인먼트(WBTN) 주가가 34% 하락한 후 저렴한가요? - Yahoo Finance",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
     {
       "id": "rss-c7d79abfd2418c15",
       "competitor": "webtoon",
@@ -28,20 +56,6 @@
       "verificationStatus": "unverified",
       "titleKo": "카카오, 웹툰 사업 분사해 픽코마에 매각 - Comics Beat",
       "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-c12ccb1c3baedac3",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Kakao Entertainment to Sell Webtoon, Web Novel Unit to Japan's Piccoma for approximately $232 Million, Bets Everything on Music and Media - BigGo Finance",
-      "publishedAt": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81VVV4ZW5yVnhMSklkZTYwbk9uOWdGQ3g0MWNlbXloVlhPLW1EY25hTFJuX3Ywb29yR1dtLVJaVkQxaTdOVnh0N0ZLSHBiRTNCT1dpTG1NWjRKYWlJdVc1My02YXJOYTlfcjBib0VCNUZrbldGVHc?oc=5",
-      "source": "BigGo Finance",
-      "verificationStatus": "unverified",
-      "titleKo": "카카오엔터테인먼트, 웹툰·웹소설 사업부문을 일본 Piccoma에 약 2억 3,200만 달러에 매각, 음악 및 미디어 사업에 모든 역량 집중 - BigGo Finance",
-      "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
@@ -73,16 +87,16 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-81d2e11d73ceee8e",
+      "id": "rss-c12ccb1c3baedac3",
       "competitor": "webtoon",
-      "type": "콘텐츠·IP",
-      "category": "콘텐츠·IP",
-      "title": "Sales of Gifted Webtoon Increase 27-Fold Following Live-Action Adaptation's Debut - Anime News Network",
-      "publishedAt": "2026-12-21",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYlEtZk5zZ1g3dW5HNFV3WXhwczQ0d1VFYVJUNkRwZm9FaDBvOFh1bFctV1FlVF9UeFVOODZsbzRMSEZDdU81X0pwY2NVSmlvZGxySWo0VjVkN1pBWS14Zjg5WkI4WWVoOFJjbm91RWlNQmFJUklkMXJGaG9vOGVtN0k2cV95eFUxTWxkMDVwRmNDTHQ4U3hjakxJQU40TWdPNUxGZ3k3bW90ZEVZVkpJbTVQcVcydjJydlRmdWFVZ2VFbG1LR1ZfbXZFcDNUclB1Y1E?oc=5",
-      "source": "Anime News Network",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "Kakao Entertainment to Sell Webtoon, Web Novel Unit to Japan's Piccoma for approximately $232 Million, Bets Everything on Music and Media - BigGo Finance",
+      "publishedAt": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81VVV4ZW5yVnhMSklkZTYwbk9uOWdGQ3g0MWNlbXloVlhPLW1EY25hTFJuX3Ywb29yR1dtLVJaVkQxaTdOVnh0N0ZLSHBiRTNCT1dpTG1NWjRKYWlJdVc1My02YXJOYTlfcjBib0VCNUZrbldGVHc?oc=5",
+      "source": "BigGo Finance",
       "verificationStatus": "unverified",
-      "titleKo": "실사판 영화 개봉 후 웹툰 '기프트' 판매량 27배 증가 - 애니메이션 뉴스 네트워크",
+      "titleKo": "카카오엔터테인먼트, 웹툰·웹소설 사업부문을 일본 Piccoma에 약 2억 3,200만 달러에 매각, 음악 및 미디어 사업에 모든 역량 집중 - BigGo Finance",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
@@ -157,20 +171,6 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-24154195825199d4",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "'Omniscient Reader' wins grand prize at 2026 World Webtoon Awards - The Korea Times",
-      "publishedAt": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVHBiUkdseFhsYXFlM2xsMzNDcTdzc1IwQlBqSzhVeFk3WnRlN1JHOEYza0JlOFNIVkZIMGNEc2ZEM1FSVDhBdjZURlNkSTNsU2pVSkNmZjd5WC1fNzVZbVhjV3J0V2xrcVV0SUZCMElja0wzZExXX2JDd0F4QXI2a0R2dmxGV1hiVlp1Y0pMSTJabDB3MGZoYVdBZmNMYk5wZ1hqLUNiTlE5U2t3clV2R2F1RWpLS1A1QWVLRC1BZ9IBxAFBVV95cUxPVUZzWHBYeC00bjQtZzhYZkdPN2FndWJobU0zRGJTN0tBLXdqaUJ5NlNWd2ZLNXRMX0tGSHdsMkFHRkdJS0dFMkNNTW1Qby05RlhWRDVKOVRKOXNGaW8tRVFHTnRXODF2WndYMnRZWmlwVEgzOFhQVS1VRnpIdlAtamdtZHNZNmpzZUNtb3VNNU5ZTEp2S2dzWU1hb3JTS3Q5QU1jS2pzZTQzemNlclNDMHVSVkR5MmRFZlUtd3dZLUhzWmNx?oc=5",
-      "source": "The Korea Times",
-      "verificationStatus": "unverified",
-      "titleKo": "'전지적 독자', 2026 월드웹툰대상 대상 수상 - 코리아타임스",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
       "id": "rss-9c90462e82d5ad6f",
       "competitor": "webtoon",
       "type": "콘텐츠·IP",
@@ -185,16 +185,16 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-e3e61777f2c5fcb1",
+      "id": "rss-24154195825199d4",
       "competitor": "webtoon",
-      "type": "콘텐츠·IP",
-      "category": "콘텐츠·IP",
-      "title": "Webtoon-Based Live-Action Series Study Group Season 2 Set for 2027 Release - Anime News Network",
-      "publishedAt": "2026-12-03",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZGI0bzNERUxYVm42TkFfb0ZGYjQ0b0xfQjFRYW1BY0RJWVhINzdwUjNFWHBvZDlQTXRaZEswbkg0SENMdUwtTDdGY296WmNuVDRtVnFyVUE4cUsyR1dRSWt4MFVvNFJodmZtMjBSYjJWOWZfS0pCZGRSNXJOU3dRa3UxX2tKMzVNU0M4MmRiSzdpUDB1c0o5NWlUcFYwTzJ1X2lZejNEa0RSNDB4OFhWdUttX2VMQ0J0eWJoa1hZYmhUZnV0d1lmWFA2NA?oc=5",
-      "source": "Anime News Network",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "'Omniscient Reader' wins grand prize at 2026 World Webtoon Awards - The Korea Times",
+      "publishedAt": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVHBiUkdseFhsYXFlM2xsMzNDcTdzc1IwQlBqSzhVeFk3WnRlN1JHOEYza0JlOFNIVkZIMGNEc2ZEM1FSVDhBdjZURlNkSTNsU2pVSkNmZjd5WC1fNzVZbVhjV3J0V2xrcVV0SUZCMElja0wzZExXX2JDd0F4QXI2a0R2dmxGV1hiVlp1Y0pMSTJabDB3MGZoYVdBZmNMYk5wZ1hqLUNiTlE5U2t3clV2R2F1RWpLS1A1QWVLRC1BZ9IBxAFBVV95cUxPVUZzWHBYeC00bjQtZzhYZkdPN2FndWJobU0zRGJTN0tBLXdqaUJ5NlNWd2ZLNXRMX0tGSHdsMkFHRkdJS0dFMkNNTW1Qby05RlhWRDVKOVRKOXNGaW8tRVFHTnRXODF2WndYMnRZWmlwVEgzOFhQVS1VRnpIdlAtamdtZHNZNmpzZUNtb3VNNU5ZTEp2S2dzWU1hb3JTS3Q5QU1jS2pzZTQzemNlclNDMHVSVkR5MmRFZlUtd3dZLUhzWmNx?oc=5",
+      "source": "The Korea Times",
       "verificationStatus": "unverified",
-      "titleKo": "웹툰 기반 실사 시리즈 스터디 그룹 시즌 2 2027년 개봉 예정 - 애니메이션 뉴스 네트워크",
+      "titleKo": "'전지적 독자', 2026 월드웹툰대상 대상 수상 - 코리아타임스",
       "translationStatus": "machine_google",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
@@ -209,6 +209,20 @@
       "source": "The Korea Times",
       "verificationStatus": "unverified",
       "titleKo": "월드 웹툰 페스티벌, 인기 디지털 만화를 스크린 밖으로 - 코리아타임스",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-5b531df1899848c5",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "WEBTOON CANVAS is Bringing Comics from Around the World to Global Readers - The Outerhaven",
+      "publishedAt": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNXy1aLURoRG9FZlhiWXZwRW1tWi1TN3FxclZaM3BYRElOd19BdDg5THdDdkRFejFhX1A0ZFJrbW5rVFotTDc2N0s1S2thSllIaDNHbUtBSEdOU0lnckhpV2NGZWNYV0hrQnZmaGFTcVYzb2JyUnFZeXR3QVNSdXJQZE1aOWc5OU9ab3hqLWx4NS1aWXlQUlFLYWQxOHlSbHByeFpXb3Bjbw?oc=5",
+      "source": "The Outerhaven",
+      "verificationStatus": "unverified",
+      "titleKo": "WEBTOON CANVAS, 전 세계 만화를 전 세계 독자에게 선보이다 - The Outerhaven",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     }
