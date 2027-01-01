@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-31T06:34:08.978969+00:00",
+  "updatedAt": "2027-01-01T07:02:44.528696+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
+    {
+      "id": "rss-0a193ab2ccb5415a",
+      "competitor": "webtoon",
+      "type": "비즈니스·전략",
+      "category": "비즈니스·전략",
+      "title": "Kakao Spins Off Its Webtoon Business And Sells It To Itself… Sort Of - Bleeding Cool News",
+      "publishedAt": "2026-12-31",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQklyREFuM2NaZnE1TXpSM2VWRmNsbXBELUpmUjF4ckk5amY3Z003S0lSUUxvX01iYUlnaTVZT2NZVG1oa01aa2pETlYtLUZJcGYyb3FyT2VvcFlwS290XzBYVzduTXVaSDdhQ2N0Z01sQkl1bktZcUdscUd0YUl2R1ZNS2dwcldfMnZQMVpHcDRuejBxeVAwbXk0Skl5SndrQkE?oc=5",
+      "source": "Bleeding Cool News",
+      "verificationStatus": "unverified",
+      "titleKo": "카카오, 웹툰사업 분사…직접 매각…",
+      "translationStatus": "machine_google",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
     {
       "id": "rss-3b426958321672b2",
       "competitor": "manta",
@@ -59,6 +73,20 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
+      "id": "rss-c12ccb1c3baedac3",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "Kakao Entertainment to Sell Webtoon, Web Novel Unit to Japan's Piccoma for approximately $232 Million, Bets Everything on Music and Media - BigGo Finance",
+      "publishedAt": "2026-12-23",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81VVV4ZW5yVnhMSklkZTYwbk9uOWdGQ3g0MWNlbXloVlhPLW1EY25hTFJuX3Ywb29yR1dtLVJaVkQxaTdOVnh0N0ZLSHBiRTNCT1dpTG1NWjRKYWlJdVc1My02YXJOYTlfcjBib0VCNUZrbldGVHc?oc=5",
+      "source": "BigGo Finance",
+      "verificationStatus": "unverified",
+      "titleKo": "카카오엔터테인먼트, 웹툰·웹소설 사업부문을 일본 Piccoma에 약 2억 3,200만 달러에 매각, 음악 및 미디어 사업에 모든 역량 집중 - BigGo Finance",
+      "translationStatus": "machine_mymemory",
+      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
       "id": "rss-9b95a07efb6f62c4",
       "competitor": "webtoon",
       "type": "비즈니스·전략",
@@ -83,20 +111,6 @@
       "source": "Anime News Network",
       "verificationStatus": "unverified",
       "titleKo": "웹툰 '나노머신'이 2026년 대한민국 콘텐츠 대상 만화 부문 대통령상 수상 - 애니메이션 뉴스 네트워크",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-c12ccb1c3baedac3",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "Kakao Entertainment to Sell Webtoon, Web Novel Unit to Japan's Piccoma for approximately $232 Million, Bets Everything on Music and Media - BigGo Finance",
-      "publishedAt": "2026-12-22",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81VVV4ZW5yVnhMSklkZTYwbk9uOWdGQ3g0MWNlbXloVlhPLW1EY25hTFJuX3Ywb29yR1dtLVJaVkQxaTdOVnh0N0ZLSHBiRTNCT1dpTG1NWjRKYWlJdVc1My02YXJOYTlfcjBib0VCNUZrbldGVHc?oc=5",
-      "source": "BigGo Finance",
-      "verificationStatus": "unverified",
-      "titleKo": "카카오엔터테인먼트, 웹툰·웹소설 사업부문을 일본 Piccoma에 약 2억 3,200만 달러에 매각, 음악 및 미디어 사업에 모든 역량 집중 - BigGo Finance",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
@@ -209,20 +223,6 @@
       "source": "The Korea Times",
       "verificationStatus": "unverified",
       "titleKo": "월드 웹툰 페스티벌, 인기 디지털 만화를 스크린 밖으로 - 코리아타임스",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-5b531df1899848c5",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "WEBTOON CANVAS is Bringing Comics from Around the World to Global Readers - The Outerhaven",
-      "publishedAt": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNXy1aLURoRG9FZlhiWXZwRW1tWi1TN3FxclZaM3BYRElOd19BdDg5THdDdkRFejFhX1A0ZFJrbW5rVFotTDc2N0s1S2thSllIaDNHbUtBSEdOU0lnckhpV2NGZWNYV0hrQnZmaGFTcVYzb2JyUnFZeXR3QVNSdXJQZE1aOWc5OU9ab3hqLWx4NS1aWXlQUlFLYWQxOHlSbHByeFpXb3Bjbw?oc=5",
-      "source": "The Outerhaven",
-      "verificationStatus": "unverified",
-      "titleKo": "WEBTOON CANVAS, 전 세계 만화를 전 세계 독자에게 선보이다 - The Outerhaven",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     }
