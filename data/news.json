@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2027-01-01T07:02:44.528696+00:00",
+  "updatedAt": "2027-01-02T06:33:46.129410+00:00",
   "source": "Google News RSS metadata (unverified); headline machine translation (unofficial)",
   "articles": [
+    {
+      "id": "rss-3616e955a6fbb0e9",
+      "competitor": "webtoon",
+      "type": "비즈니스·전략",
+      "category": "비즈니스·전략",
+      "title": "Kakao Ent. to Spin Off Webtoon & Web Novel Business, Sell It to Kakao piccoma - Anime News Network",
+      "publishedAt": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcDlFaHZUc1RvS0g4UE9GUFkxRTBKMmc0RmcxWmhTZUNGQXBDaTFnSWZ6WEZnUFl2RXBmdGhTdGp6T3Rqc3ViXzdadmQ0WHFDUk81dHVGVmtvOHlpWDlteVVxT2RMdHE0QjlrSnk4ckN3U2Q0cktUM1hWb0NRNzJVZTFPb2dGM1dDcUR0SDN2WWY3Rmt2VDFQSDBiaW54c2hqR1BoOVE2eXJaeS1GYy1MZENNNTQ3Nl80WVpnbVducjduV0lRenotTUVnZG9ra0E?oc=5",
+      "source": "Anime News Network",
+      "verificationStatus": "unverified",
+      "titleKo": "Kakao Ent. to Spin Off Webtoon & Web Novel Business, Sell It to Kakao piccoma - Anime News Network",
+      "translationStatus": "unavailable",
+      "summary": "한국어 번역을 가져오지 못했습니다. RSS 제목 기준 자동 분류이며 기사 본문과 관련성은 검증되지 않았습니다."
+    },
     {
       "id": "rss-0a193ab2ccb5415a",
       "competitor": "webtoon",
@@ -59,20 +73,6 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-8a37cd4077a37343",
-      "competitor": "webtoon",
-      "type": "비즈니스·전략",
-      "category": "비즈니스·전략",
-      "title": "Kakao to spin off its webtoon business and sell it to Piccoma - Comics Beat",
-      "publishedAt": "2026-12-23",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcHdsekhCbzdfUV9Ud1ZiRWFoa1BneDZyVnJjbnVrcUcwejZCSHlVRFlVYlJOLWJ2c19pSktDeEVPY3lxbEZOYkVTQW1Gd1hCNnNLNHNucGdSMUVDOUR3THFmcTFfZDViaGcwUnMwX0RETUtxdmpMWngzTS1Da3RXeFg2R1dyaS1lekNDMG5lM0lxV0E?oc=5",
-      "source": "Comics Beat",
-      "verificationStatus": "unverified",
-      "titleKo": "카카오, 웹툰 사업 분사해 픽코마에 매각 - Comics Beat",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
       "id": "rss-c12ccb1c3baedac3",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -113,6 +113,34 @@
       "titleKo": "웹툰 '나노머신'이 2026년 대한민국 콘텐츠 대상 만화 부문 대통령상 수상 - 애니메이션 뉴스 네트워크",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-d8c17e3985f8ceb8",
+      "competitor": "webtoon",
+      "type": "비즈니스·전략",
+      "category": "비즈니스·전략",
+      "title": "AI-Generated Live-Action Series of The Long Way of the Warrior Webtoon to Launch Globally on December 24 - Anime News Network",
+      "publishedAt": "2026-12-22",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQM2RVT0ZSdk8tTXlRZmRicGpfaXRfMUtiRlJQb3hRb292WWtnR1lTcW56TlladUJ2YURiNldXQmJaZndjbUZHWHdLT1pUVTlqWmF1TUVOMTQxRjNVU1EzN29fTDUtSDBCdDNQU0FxOGZJMjc5LWstZThiUjJ0a0QxYUZRMWVBeVl6VHFOZWFIcFFqbFRDSmtqWFYwV25MTjg0clNQVEd6TmJ1NnNYSWp6dFVYa19vRWEwUFYyemIyZDVrcDB6cEFJZFhMZUhqaWxmdzBVUm5zSDl0VXB1NUdJYXZQblc?oc=5",
+      "source": "Anime News Network",
+      "verificationStatus": "unverified",
+      "titleKo": "AI-Generated Live-Action Series of The Long Way of the Warrior Webtoon to Launch Globally on December 24 - Anime News Network",
+      "translationStatus": "unavailable",
+      "summary": "한국어 번역을 가져오지 못했습니다. RSS 제목 기준 자동 분류이며 기사 본문과 관련성은 검증되지 않았습니다."
+    },
+    {
+      "id": "rss-5809ecd948cd958f",
+      "competitor": "webtoon",
+      "type": "기타 업계 뉴스",
+      "category": "기타 업계 뉴스",
+      "title": "\"The Remarried Empress\" Keeps the Destination but Rewrites the Road: The Biggest Changes from the Webtoon - LaughingPlace.com",
+      "publishedAt": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPT3p2OVY4VllUclgyd3JKYUY3ZE1CMEJHQ3h6d2tqS1hMOXhWckhzLVFzWkZwNVZvWThhRVd3cERxc2NwUldRRGJhZTFDTUp3OEs3dWtoX3Fua3lhRnl1MVdRbFFXeWhKbFRkTnd4WFZhMnpEUnZwMTY1V0JuWEN2WjR1WXFYR2hFTUVZaGdTLWI?oc=5",
+      "source": "LaughingPlace.com",
+      "verificationStatus": "unverified",
+      "titleKo": "\"The Remarried Empress\" Keeps the Destination but Rewrites the Road: The Biggest Changes from the Webtoon - LaughingPlace.com",
+      "translationStatus": "unavailable",
+      "summary": "한국어 번역을 가져오지 못했습니다. RSS 제목 기준 자동 분류이며 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
       "id": "rss-939192ba4e54572b",
@@ -171,34 +199,6 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-d898278560161147",
-      "competitor": "webtoon",
-      "type": "기타 업계 뉴스",
-      "category": "기타 업계 뉴스",
-      "title": "WEBTOON Entertainment Inc. Announces Summary Notice of Pendency and Proposed Settlement of Stockholder Derivative Actions - Yahoo Finance",
-      "publishedAt": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVDE2c3JhQ2RqUEd3Tk9qUzVqYnNfSU1IZ00zZzh5Xy10M2UwMHU5TFAxUHhlVU10U21wNE94WHg5b1M1RWRCRlh5ZFFlaGlnVXNxSnRXaTdpYnQ5S2RKSmdScmpCS0ZncHhCV2ZieWozVk1qZWVaRjdYQmI4Q1JZTjJyeGZkbW5oYjV2b2IzelJ1UVJ3S2hYMW0xTVVXM2I5XzUxTTdEZ1BhNGh4?oc=5",
-      "source": "Yahoo Finance",
-      "verificationStatus": "unverified",
-      "titleKo": "WEBTOON Entertainment Inc., 주주 파생 소송의 계류 및 제안된 합의에 대한 요약 공고 발표 - Yahoo Finance",
-      "translationStatus": "machine_mymemory",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
-      "id": "rss-9c90462e82d5ad6f",
-      "competitor": "webtoon",
-      "type": "콘텐츠·IP",
-      "category": "콘텐츠·IP",
-      "title": "Webtoon-Based Live-Action Series Nameless Lantern to Debut in 2027 - Anime News Network",
-      "publishedAt": "2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdGlnSEp3UFpMNXV6VDBQYzJNVzlNdVlXam5JbUJsR0FrVVd3SnI4RjRNdUtvcXBla0EyQnIzcGVCazJ2YWJsQmZLZVB4T3B2NVVTTE1wWjBGcmhkU2lrUDNDOWFIVHFhZ1B5YzI4OGZQSXdnV3hmbWI3TnB1aDhlM1ZBUXV4UVJ3MHgxcmZXMmJkb0dpVDdmU19iNjZlc2Ntc3RSSVpMT1Q4VUN3enRLcEtURGd4dWZlODFnQmxvZ2M?oc=5",
-      "source": "Anime News Network",
-      "verificationStatus": "unverified",
-      "titleKo": "웹툰 기반 실사 시리즈 '무명의 랜턴' 2027년 데뷔 - 애니메이션 뉴스 네트워크",
-      "translationStatus": "machine_google",
-      "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
-    },
-    {
       "id": "rss-24154195825199d4",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
@@ -213,16 +213,16 @@
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     },
     {
-      "id": "rss-3b867a85aaf97ec3",
+      "id": "rss-d898278560161147",
       "competitor": "webtoon",
       "type": "기타 업계 뉴스",
       "category": "기타 업계 뉴스",
-      "title": "World Webtoon Festival brings hit digital comics off screen - The Korea Times",
-      "publishedAt": "2026-12-02",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYzJzTGQydHY4R2dtUGlHQ2tiZjhKdEJ2ajljdlR2ZzlmUTducUZGVFdiU1Z6Y1A4aWY4bFpFTUpaTEN2NWhwalB4S3k1QUJsei1rdTFaSUU0dzlpNV93elFtTkcwT05EN0g5OEtRQ3BScFZ0UkZLVUFZSUVNQWxwRDg5Wml4OWVpQW5adjFYSnpQQm04elVRY2F3QTlpOF83ZmxWaEFUcXFpNFVsRVNxUlZmRF9DbUhNc2tEMVNn0gHDAUFVX3lxTE1WZUVxZGVHU3dPRFkyUEF5dTBERXljMmRrWVhQRThiT1hXYlBSVVg3dUJNSE1hUkZha2EyTDNMTXNEVmpSeFdlY0wtOHd1WFRwdUNuNlVVMHlRYm5uazFUU0JQVEVxZnBWLTN0TG52LVNmSkZRMmFmOEllQ29nZC15Rk44eHd6RVoxOERiSjFXRmFFdGVGWUZMYTU3c2FBODd2UlZIZENCa2l6YUJnU1dBbUJxcFFmWGI3S2t4YU9YTktZYw?oc=5",
-      "source": "The Korea Times",
+      "title": "WEBTOON Entertainment Inc. Announces Summary Notice of Pendency and Proposed Settlement of Stockholder Derivative Actions - Yahoo Finance",
+      "publishedAt": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVDE2c3JhQ2RqUEd3Tk9qUzVqYnNfSU1IZ00zZzh5Xy10M2UwMHU5TFAxUHhlVU10U21wNE94WHg5b1M1RWRCRlh5ZFFlaGlnVXNxSnRXaTdpYnQ5S2RKSmdScmpCS0ZncHhCV2ZieWozVk1qZWVaRjdYQmI4Q1JZTjJyeGZkbW5oYjV2b2IzelJ1UVJ3S2hYMW0xTVVXM2I5XzUxTTdEZ1BhNGh4?oc=5",
+      "source": "Yahoo Finance",
       "verificationStatus": "unverified",
-      "titleKo": "월드 웹툰 페스티벌, 인기 디지털 만화를 스크린 밖으로 - 코리아타임스",
+      "titleKo": "WEBTOON Entertainment Inc., 주주 파생 소송의 계류 및 제안된 합의에 대한 요약 공고 발표 - Yahoo Finance",
       "translationStatus": "machine_mymemory",
       "summary": "RSS 제목의 자동 번역입니다. 기사 본문과 관련성은 검증되지 않았습니다."
     }
